@@ -2,12 +2,14 @@ import type {
   ParticipantExperienceProgress,
   ParticipantModuleProgress,
 } from "./types";
-import { deleteServerSection, scheduleSectionSave, SECTION_TO_MODULE, type ServerAssessment } from "./persistence";
+import { deleteServerSection, scheduleSectionSave, SECTION_TO_MODULE, setPersistenceAssessmentContext, type ServerAssessment } from "./persistence";
 import { LMU_ORIGINAL_EXPERIENCE_ID } from "./original-journey";
 
 const STORAGE_KEY = "lmu-platform-v1";
 const saveVersions = new Map<string, number>();
 let resetGeneration = 0;
+let restoreReady = false;
+export function setProgressRestoreReady(ready: boolean) { restoreReady = ready; }
 
 const PROGRESS_EVENT = "lmu-progress-change";
 
@@ -51,6 +53,8 @@ export function bindAssessment(assessmentId: string) {
   const store = readStore();
   if (store.assessmentId !== assessmentId) { store.experiences = {}; resetGeneration++; }
   store.assessmentId = assessmentId;
+  restoreReady = false;
+  setPersistenceAssessmentContext(assessmentId);
   writeStore(store);
 }
 
@@ -86,7 +90,7 @@ export async function saveModuleProgress(
   progress: ParticipantModuleProgress,
 ) {
   const store = readStore();
-  if (!store.assessmentId) return false;
+  if (!restoreReady || !store.assessmentId) return false;
   const assessmentId = store.assessmentId;
   const generation = resetGeneration;
   const saveKey = `${experienceId}:${progress.moduleId}`;
@@ -150,6 +154,7 @@ export function hydrateFromServer(server: ServerAssessment) {
   const store = readStore();
   if (store.assessmentId !== server.assessment.id) { store.experiences = {}; resetGeneration++; }
   store.assessmentId = server.assessment.id;
+  setPersistenceAssessmentContext(server.assessment.id);
   store.participantProfile = { firstName: server.participant.first_name, email: server.participant.email };
   const localExperience = store.experiences[LMU_ORIGINAL_EXPERIENCE_ID] ?? { experienceId: LMU_ORIGINAL_EXPERIENCE_ID, moduleProgress: [] };
   const responseBySection = new Map(server.sectionResponses.map((item) => [item.section_key, item]));
@@ -174,10 +179,11 @@ export function hydrateFromServer(server: ServerAssessment) {
   for (const remote of serverModules) {
     const index = merged.findIndex((item) => item.moduleId === remote.moduleId);
     if (index === -1) merged.push(remote);
-    else if (merged[index].updatedAt && remote.updatedAt && remote.updatedAt > merged[index].updatedAt!) merged[index] = remote;
+    else if (remote.status === "completed" || (merged[index].updatedAt && remote.updatedAt && remote.updatedAt > merged[index].updatedAt!)) merged[index] = remote;
   }
   store.experiences[LMU_ORIGINAL_EXPERIENCE_ID] = { ...localExperience, moduleProgress: merged };
   writeStore(store);
+  restoreReady = true;
 }
 
 export function resetModuleProgress(experienceId: string, moduleId: string) {

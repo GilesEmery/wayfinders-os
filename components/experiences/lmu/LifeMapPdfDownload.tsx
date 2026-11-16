@@ -19,8 +19,8 @@ const cream = "#fbf8f1";
 const border = "#d8d1c4";
 
 const styles = StyleSheet.create({
-  page: { backgroundColor: "#ffffff", color: charcoal, fontFamily: "Helvetica", fontSize: 8.5, paddingBottom: 42, paddingHorizontal: 34, paddingTop: 0 },
-  header: { alignItems: "center", backgroundColor: charcoal, flexDirection: "row", height: 42, justifyContent: "space-between", marginBottom: 12, marginHorizontal: -34, overflow: "hidden", paddingHorizontal: 34, position: "relative" },
+  page: { backgroundColor: "#ffffff", color: charcoal, fontFamily: "Helvetica", fontSize: 8.5, paddingBottom: 42, paddingHorizontal: 34, paddingTop: 54 },
+  header: { alignItems: "center", backgroundColor: charcoal, flexDirection: "row", height: 42, justifyContent: "space-between", marginBottom: 0, marginHorizontal: 0, overflow: "hidden", paddingHorizontal: 34, position: "absolute", top: 0, left: 0, right: 0 },
   headerTerrain: { height: 105, opacity: .15, position: "absolute", right: -8, top: -31, width: 150 },
   logo: { height: 22, objectFit: "contain", width: 110 },
   headerText: { color: "#c4c8c5", fontSize: 6.5, letterSpacing: 1.2, position: "relative", textTransform: "uppercase" },
@@ -80,10 +80,16 @@ function Badge({ id, size = 28 }: { id: string; size?: number }) {
 function RunningChrome({ assetBase = "", pageKey }: { assetBase?: string; pageKey: string }) {
   return <>
     {/* eslint-disable-next-line jsx-a11y/alt-text -- react-pdf Image has no HTML alt prop */}
-    <View key={`header-${pageKey}`} style={styles.header}><Image src={`${assetBase}/brand/lmu/maps/map-gray-header.png`} style={styles.headerTerrain}/><Image src={`${assetBase}/brand/lmu/lmu-wordmark-invert.png`} style={styles.logo}/><Text style={styles.headerText}>Assessment Results · Your Life Map</Text></View>
+    <View fixed key={`header-${pageKey}`} style={styles.header}><Image src={`${assetBase}/brand/lmu/maps/map-gray-header.png`} style={styles.headerTerrain}/><Image src={`${assetBase}/brand/lmu/lmu-wordmark-invert.png`} style={styles.logo}/><Text style={styles.headerText}>Assessment Results · Your Life Map</Text></View>
     {/* eslint-disable-next-line jsx-a11y/alt-text -- react-pdf Image has no HTML alt prop */}
     <View fixed key={`footer-${pageKey}`} style={styles.footer}><Text>Life Mapping U</Text><Text render={({ pageNumber, totalPages }) => `Page ${pageNumber} of ${totalPages}`} style={styles.footerCenter}/><Image src={`${assetBase}/brand/wayfinders/Wayfinders_Logo_SecondaryFull_Black.png`} style={styles.wayfindersLogo}/></View>
   </>;
+}
+
+function Preview({section}:{section:LifeMapPdfSection}) {
+  const parts=section.preview.split("→");
+  if(section.id!=="salary"||parts.length!==2)return <Text style={styles.preview}>{section.preview}</Text>;
+  return <View style={{flexDirection:"row",alignItems:"center",gap:4}}><Text style={styles.preview}>{parts[0].trim()}</Text><Svg width={22} height={10} viewBox="0 0 22 10"><Path d="M 1 5 L 20 5 M 16 1 L 20 5 L 16 9" stroke="#f36a21" strokeWidth={1.4} fill="none"/></Svg><Text style={styles.preview}>{parts[1].trim()}</Text></View>;
 }
 
 function Section({ section }: { section: LifeMapPdfSection }) {
@@ -103,9 +109,9 @@ export function LifeMapDocument({ sections, assetBase = "" }: { sections: LifeMa
   const priorities = sections.filter((section) => section.id !== "success-stories");
   const detailSections = foundation ? [foundation, ...priorities] : priorities;
   return <Document title="Life Mapping U - Your Life Map" author="Wayfinders">
-    <Page size="LETTER" style={styles.page} wrap><RunningChrome assetBase={assetBase} pageKey="one"/><Text style={styles.eyebrow}>Your Life Map</Text><Text style={styles.title}>Your foundation and current priorities.</Text><View style={styles.rule}/>{foundation ? <View style={styles.foundationCard} wrap={false}><Badge id={foundation.id} size={26}/><View style={styles.cardBody}><Text style={styles.cardRank}>Foundation</Text><Text style={styles.cardTitle}>{foundation.title}</Text><Text style={styles.preview}>{foundation.preview}</Text></View></View> : null}<Text style={styles.prioritiesLabel}>Your Priorities</Text><View style={styles.grid}>{priorities.map((section) => <View key={section.id} style={styles.card} wrap={false}><Text style={styles.number}>{String(section.number).padStart(2, "0")}</Text><Badge id={section.id} size={26}/><View style={styles.cardBody}><Text style={styles.cardTitle}>{section.title}</Text><Text style={styles.cardRank}>{section.rankLabel}</Text><Text style={styles.preview}>{section.preview}</Text></View></View>)}</View><SectionRows sections={detailSections.slice(0,4)}/></Page>
+    <Page size="LETTER" style={styles.page} wrap><RunningChrome assetBase={assetBase} pageKey="one"/><Text style={styles.eyebrow}>Your Life Map</Text><Text style={styles.title}>Your foundation and current priorities.</Text><View style={styles.rule}/>{foundation ? <View style={styles.foundationCard} wrap={false}><Badge id={foundation.id} size={26}/><View style={styles.cardBody}><Text style={styles.cardRank}>Foundation</Text><Text style={styles.cardTitle}>{foundation.title}</Text><Text style={styles.preview}>{foundation.preview}</Text></View></View> : null}<Text style={styles.prioritiesLabel}>Your Priorities</Text><View style={styles.grid}>{priorities.map((section) => <View key={section.id} style={styles.card} wrap={false}><Text style={styles.number}>{String(section.number).padStart(2, "0")}</Text><Badge id={section.id} size={26}/><View style={styles.cardBody}><Text style={styles.cardTitle}>{section.title}</Text><Text style={styles.cardRank}>{section.rankLabel}</Text><Preview section={section}/></View></View>)}</View><SectionRows sections={detailSections.slice(0,4)}/></Page>
     <Page size="LETTER" style={styles.page} wrap>
-      <View style={styles.header}>
+      <View fixed style={styles.header}>
         {/* eslint-disable-next-line jsx-a11y/alt-text -- react-pdf Image has no HTML alt prop */}
         <Image src={`${assetBase}/brand/lmu/maps/map-gray-header.png`} style={styles.headerTerrain}/>
         {/* eslint-disable-next-line jsx-a11y/alt-text -- react-pdf Image has no HTML alt prop */}

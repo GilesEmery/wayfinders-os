@@ -8,5 +8,5 @@ export const metadata: Metadata = {
 };
 
 export default function LifeMappingULayout({ children }: LayoutProps<"/experiences/life-mapping-u">) {
-  return <><PlatformAuthGate /><LMUPersistenceHydrator />{children}</>;
+  return <><PlatformAuthGate /><LMUPersistenceHydrator>{children}</LMUPersistenceHydrator></>;
 }

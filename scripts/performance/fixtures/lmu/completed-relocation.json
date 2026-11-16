@@ -1,0 +1,3354 @@
+{
+  "experiences": {
+    "life-mapping-u-original": {
+      "experienceId": "life-mapping-u-original",
+      "moduleProgress": [
+        {
+          "moduleId": "success-stories",
+          "status": "completed",
+          "startedAt": "2026-11-16T16:29:49.608Z",
+          "completedAt": "2026-11-16T16:29:49.608Z",
+          "responses": {
+            "stories": [
+              {
+                "id": "story-1",
+                "title": "Story 1",
+                "story": "I organized test project 1, solved a problem and helped our team finish.",
+                "reflection": "I liked planning and supporting people.",
+                "createdAt": "2026-11-16T16:29:49.608Z",
+                "updatedAt": "2026-11-16T16:29:49.608Z"
+              },
+              {
+                "id": "story-2",
+                "title": "Story 2",
+                "story": "I organized test project 2, solved a problem and helped our team finish.",
+                "reflection": "I liked planning and supporting people.",
+                "createdAt": "2026-11-16T16:29:49.608Z",
+                "updatedAt": "2026-11-16T16:29:49.608Z"
+              },
+              {
+                "id": "story-3",
+                "title": "Story 3",
+                "story": "I organized test project 3, solved a problem and helped our team finish.",
+                "reflection": "I liked planning and supporting people.",
+                "createdAt": "2026-11-16T16:29:49.608Z",
+                "updatedAt": "2026-11-16T16:29:49.608Z"
+              },
+              {
+                "id": "story-4",
+                "title": "Story 5",
+                "story": "I organized test project 4, solved a problem and helped our team finish.",
+                "reflection": "I liked planning and supporting people.",
+                "createdAt": "2026-11-16T16:29:49.608Z",
+                "updatedAt": "2026-11-16T16:29:49.608Z"
+              },
+              {
+                "id": "story-5",
+                "title": "Story 5",
+                "story": "I organized test project 5, solved a problem and helped our team finish.",
+                "reflection": "I liked planning and supporting people.",
+                "createdAt": "2026-11-16T16:29:49.608Z",
+                "updatedAt": "2026-11-16T16:29:49.608Z"
+              }
+            ],
+            "topThreeSelection": {
+              "comparisons": [],
+              "proposedStoryIds": [
+                "story-1",
+                "story-4",
+                "story-5"
+              ],
+              "finalStoryIds": [
+                "story-1",
+                "story-4",
+                "story-5"
+              ],
+              "finalizedAt": "2026-11-16T16:29:49.608Z"
+            }
+          },
+          "derivedResults": {
+            "finalStoryIds": [
+              "story-1",
+              "story-4",
+              "story-5"
+            ]
+          },
+          "result": {
+            "moduleId": "success-stories",
+            "completedAt": "2026-11-16T16:29:49.608Z",
+            "highlights": [
+              "Story 1",
+              "Story 5",
+              "Story 5"
+            ],
+            "rankedItems": [
+              {
+                "id": "story-1",
+                "label": "Story 1",
+                "rank": 1
+              },
+              {
+                "id": "story-4",
+                "label": "Story 5",
+                "rank": 2
+              },
+              {
+                "id": "story-5",
+                "label": "Story 5",
+                "rank": 3
+              }
+            ],
+            "structuredData": {
+              "stories": [
+                {
+                  "id": "story-1",
+                  "title": "Story 1",
+                  "story": "I organized test project 1, solved a problem and helped our team finish.",
+                  "reflection": "I liked planning and supporting people.",
+                  "createdAt": "2026-11-16T16:29:49.608Z",
+                  "updatedAt": "2026-11-16T16:29:49.608Z"
+                },
+                {
+                  "id": "story-2",
+                  "title": "Story 2",
+                  "story": "I organized test project 2, solved a problem and helped our team finish.",
+                  "reflection": "I liked planning and supporting people.",
+                  "createdAt": "2026-11-16T16:29:49.608Z",
+                  "updatedAt": "2026-11-16T16:29:49.608Z"
+                },
+                {
+                  "id": "story-3",
+                  "title": "Story 3",
+                  "story": "I organized test project 3, solved a problem and helped our team finish.",
+                  "reflection": "I liked planning and supporting people.",
+                  "createdAt": "2026-11-16T16:29:49.608Z",
+                  "updatedAt": "2026-11-16T16:29:49.608Z"
+                },
+                {
+                  "id": "story-4",
+                  "title": "Story 5",
+                  "story": "I organized test project 4, solved a problem and helped our team finish.",
+                  "reflection": "I liked planning and supporting people.",
+                  "createdAt": "2026-11-16T16:29:49.608Z",
+                  "updatedAt": "2026-11-16T16:29:49.608Z"
+                },
+                {
+                  "id": "story-5",
+                  "title": "Story 5",
+                  "story": "I organized test project 5, solved a problem and helped our team finish.",
+                  "reflection": "I liked planning and supporting people.",
+                  "createdAt": "2026-11-16T16:29:49.608Z",
+                  "updatedAt": "2026-11-16T16:29:49.608Z"
+                }
+              ],
+              "finalStoryIds": [
+                "story-1",
+                "story-4",
+                "story-5"
+              ]
+            }
+          },
+          "updatedAt": "2026-11-16T16:29:49.608Z"
+        },
+        {
+          "moduleId": "transferable-skills",
+          "status": "completed",
+          "startedAt": "2026-11-16T16:29:49.608Z",
+          "completedAt": "2026-11-16T16:29:49.608Z",
+          "responses": {
+            "storyIds": [
+              "story-1",
+              "story-4",
+              "story-5"
+            ],
+            "categorySelections": {
+              "realistic": {
+                "realistic-measuring": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "realistic-sewing-or-styling": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "realistic-servicing-things": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ]
+              },
+              "social": {
+                "social-explaining-concepts": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "social-giving-advice-thats-valued": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "social-talking": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ]
+              },
+              "conventional": {
+                "conventional-controlling-inventory": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "conventional-using-excel-spreadsheets": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "conventional-things-are-in-on-time": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ]
+              },
+              "artistic": {
+                "artistic-generating-new-ideas": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "artistic-adapting": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "artistic-experimenting": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ]
+              },
+              "enterprising": {
+                "enterprising-developing-trust": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "enterprising-persuading": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "enterprising-motivating-others": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ]
+              },
+              "investigative": {
+                "investigative-getting-information": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "investigative-analyzing": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "investigative-problem-solving": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ]
+              }
+            },
+            "visitedCategoryIds": [
+              "realistic",
+              "social",
+              "conventional",
+              "artistic",
+              "enterprising",
+              "investigative"
+            ],
+            "evidence": [
+              {
+                "canonicalKey": "measuring",
+                "label": "Measuring",
+                "categoryIds": [
+                  "realistic"
+                ],
+                "sourceSkillIds": [
+                  "realistic-measuring"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "sewing-or-styling",
+                "label": "Sewing or styling",
+                "categoryIds": [
+                  "realistic"
+                ],
+                "sourceSkillIds": [
+                  "realistic-sewing-or-styling"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "servicing-things",
+                "label": "Servicing things",
+                "categoryIds": [
+                  "realistic"
+                ],
+                "sourceSkillIds": [
+                  "realistic-servicing-things"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "explaining-concepts",
+                "label": "Explaining concepts",
+                "categoryIds": [
+                  "social"
+                ],
+                "sourceSkillIds": [
+                  "social-explaining-concepts"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "giving-advice-thats-valued",
+                "label": "Giving advice that’s valued",
+                "categoryIds": [
+                  "social"
+                ],
+                "sourceSkillIds": [
+                  "social-giving-advice-thats-valued"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "talking",
+                "label": "Talking",
+                "categoryIds": [
+                  "social"
+                ],
+                "sourceSkillIds": [
+                  "social-talking"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "controlling-inventory",
+                "label": "Controlling inventory",
+                "categoryIds": [
+                  "conventional"
+                ],
+                "sourceSkillIds": [
+                  "conventional-controlling-inventory"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "using-excel-spreadsheets",
+                "label": "Using Excel spreadsheets",
+                "categoryIds": [
+                  "conventional"
+                ],
+                "sourceSkillIds": [
+                  "conventional-using-excel-spreadsheets"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "things-are-in-on-time",
+                "label": "Things are in on time",
+                "categoryIds": [
+                  "conventional"
+                ],
+                "sourceSkillIds": [
+                  "conventional-things-are-in-on-time"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "generating-new-ideas",
+                "label": "Generating new ideas",
+                "categoryIds": [
+                  "artistic"
+                ],
+                "sourceSkillIds": [
+                  "artistic-generating-new-ideas"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "adapting",
+                "label": "Adapting",
+                "categoryIds": [
+                  "artistic"
+                ],
+                "sourceSkillIds": [
+                  "artistic-adapting"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "experimenting",
+                "label": "Experimenting",
+                "categoryIds": [
+                  "artistic"
+                ],
+                "sourceSkillIds": [
+                  "artistic-experimenting"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "developing-trust",
+                "label": "Developing trust",
+                "categoryIds": [
+                  "enterprising"
+                ],
+                "sourceSkillIds": [
+                  "enterprising-developing-trust"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "persuading",
+                "label": "Persuading",
+                "categoryIds": [
+                  "enterprising"
+                ],
+                "sourceSkillIds": [
+                  "enterprising-persuading"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "motivating-others",
+                "label": "Motivating others",
+                "categoryIds": [
+                  "enterprising"
+                ],
+                "sourceSkillIds": [
+                  "enterprising-motivating-others"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "problem-solving",
+                "label": "Solving problems",
+                "categoryIds": [
+                  "enterprising",
+                  "investigative"
+                ],
+                "sourceSkillIds": [
+                  "enterprising-solving-problems",
+                  "investigative-problem-solving"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "getting-information",
+                "label": "Getting information",
+                "categoryIds": [
+                  "investigative"
+                ],
+                "sourceSkillIds": [
+                  "investigative-getting-information"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "analyzing",
+                "label": "Analyzing",
+                "categoryIds": [
+                  "investigative"
+                ],
+                "sourceSkillIds": [
+                  "investigative-analyzing"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              }
+            ],
+            "candidateSkillIds": [
+              "measuring",
+              "sewing-or-styling",
+              "servicing-things",
+              "explaining-concepts",
+              "giving-advice-thats-valued",
+              "talking",
+              "controlling-inventory",
+              "using-excel-spreadsheets",
+              "things-are-in-on-time",
+              "generating-new-ideas",
+              "adapting",
+              "experimenting",
+              "developing-trust",
+              "persuading",
+              "motivating-others",
+              "problem-solving",
+              "getting-information",
+              "analyzing"
+            ],
+            "ranking": {
+              "rankingVersion": 2,
+              "groupAssignments": [],
+              "groupRankings": [],
+              "draftGroupRankings": {},
+              "currentPhase": "initial",
+              "groupPhaseComplete": false,
+              "topCandidates": [],
+              "middleCandidates": [],
+              "bottomCandidates": [],
+              "participantInteractions": 0,
+              "explicitHeadToHeadComparisons": [],
+              "explicitComparisons": [],
+              "derivedRelationships": [],
+              "topFiveContenders": [],
+              "topTenContenders": [],
+              "eliminatedFromTopFive": [],
+              "eliminatedFromTopTen": [],
+              "provisionalTopTen": [],
+              "algorithmicTopFive": [],
+              "algorithmicTopTen": [],
+              "clarificationComparisons": [],
+              "finalTopFive": [
+                "measuring",
+                "sewing-or-styling",
+                "servicing-things",
+                "explaining-concepts",
+                "giving-advice-thats-valued"
+              ],
+              "finalTopTen": [
+                "measuring",
+                "sewing-or-styling",
+                "servicing-things",
+                "explaining-concepts",
+                "giving-advice-thats-valued",
+                "talking",
+                "controlling-inventory",
+                "using-excel-spreadsheets",
+                "things-are-in-on-time",
+                "generating-new-ideas"
+              ]
+            },
+            "finalTopFiveSkillIds": [
+              "measuring",
+              "sewing-or-styling",
+              "servicing-things",
+              "explaining-concepts",
+              "giving-advice-thats-valued"
+            ],
+            "resumeScreen": "final",
+            "finalizedAt": "2026-11-16T16:29:49.608Z"
+          },
+          "derivedResults": {
+            "finalTopFive": [
+              "measuring",
+              "sewing-or-styling",
+              "servicing-things",
+              "explaining-concepts",
+              "giving-advice-thats-valued"
+            ],
+            "finalTopTen": [
+              "measuring",
+              "sewing-or-styling",
+              "servicing-things",
+              "explaining-concepts",
+              "giving-advice-thats-valued",
+              "talking",
+              "controlling-inventory",
+              "using-excel-spreadsheets",
+              "things-are-in-on-time",
+              "generating-new-ideas"
+            ],
+            "algorithmicTopTen": [],
+            "algorithmicTopFive": [],
+            "evidenceBySkill": [
+              {
+                "canonicalKey": "measuring",
+                "label": "Measuring",
+                "categoryIds": [
+                  "realistic"
+                ],
+                "sourceSkillIds": [
+                  "realistic-measuring"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "sewing-or-styling",
+                "label": "Sewing or styling",
+                "categoryIds": [
+                  "realistic"
+                ],
+                "sourceSkillIds": [
+                  "realistic-sewing-or-styling"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "servicing-things",
+                "label": "Servicing things",
+                "categoryIds": [
+                  "realistic"
+                ],
+                "sourceSkillIds": [
+                  "realistic-servicing-things"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "explaining-concepts",
+                "label": "Explaining concepts",
+                "categoryIds": [
+                  "social"
+                ],
+                "sourceSkillIds": [
+                  "social-explaining-concepts"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "giving-advice-thats-valued",
+                "label": "Giving advice that’s valued",
+                "categoryIds": [
+                  "social"
+                ],
+                "sourceSkillIds": [
+                  "social-giving-advice-thats-valued"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "talking",
+                "label": "Talking",
+                "categoryIds": [
+                  "social"
+                ],
+                "sourceSkillIds": [
+                  "social-talking"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "controlling-inventory",
+                "label": "Controlling inventory",
+                "categoryIds": [
+                  "conventional"
+                ],
+                "sourceSkillIds": [
+                  "conventional-controlling-inventory"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "using-excel-spreadsheets",
+                "label": "Using Excel spreadsheets",
+                "categoryIds": [
+                  "conventional"
+                ],
+                "sourceSkillIds": [
+                  "conventional-using-excel-spreadsheets"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "things-are-in-on-time",
+                "label": "Things are in on time",
+                "categoryIds": [
+                  "conventional"
+                ],
+                "sourceSkillIds": [
+                  "conventional-things-are-in-on-time"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "generating-new-ideas",
+                "label": "Generating new ideas",
+                "categoryIds": [
+                  "artistic"
+                ],
+                "sourceSkillIds": [
+                  "artistic-generating-new-ideas"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "adapting",
+                "label": "Adapting",
+                "categoryIds": [
+                  "artistic"
+                ],
+                "sourceSkillIds": [
+                  "artistic-adapting"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "experimenting",
+                "label": "Experimenting",
+                "categoryIds": [
+                  "artistic"
+                ],
+                "sourceSkillIds": [
+                  "artistic-experimenting"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "developing-trust",
+                "label": "Developing trust",
+                "categoryIds": [
+                  "enterprising"
+                ],
+                "sourceSkillIds": [
+                  "enterprising-developing-trust"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "persuading",
+                "label": "Persuading",
+                "categoryIds": [
+                  "enterprising"
+                ],
+                "sourceSkillIds": [
+                  "enterprising-persuading"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "motivating-others",
+                "label": "Motivating others",
+                "categoryIds": [
+                  "enterprising"
+                ],
+                "sourceSkillIds": [
+                  "enterprising-motivating-others"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "problem-solving",
+                "label": "Solving problems",
+                "categoryIds": [
+                  "enterprising",
+                  "investigative"
+                ],
+                "sourceSkillIds": [
+                  "enterprising-solving-problems",
+                  "investigative-problem-solving"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "getting-information",
+                "label": "Getting information",
+                "categoryIds": [
+                  "investigative"
+                ],
+                "sourceSkillIds": [
+                  "investigative-getting-information"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              },
+              {
+                "canonicalKey": "analyzing",
+                "label": "Analyzing",
+                "categoryIds": [
+                  "investigative"
+                ],
+                "sourceSkillIds": [
+                  "investigative-analyzing"
+                ],
+                "storyIds": [
+                  "story-1",
+                  "story-4",
+                  "story-5"
+                ],
+                "storyCount": 3
+              }
+            ]
+          },
+          "result": {
+            "moduleId": "transferable-skills",
+            "completedAt": "2026-11-16T16:29:49.608Z",
+            "highlights": [
+              "measuring",
+              "sewing-or-styling",
+              "servicing-things",
+              "explaining-concepts",
+              "giving-advice-thats-valued"
+            ],
+            "rankedItems": [
+              {
+                "id": "measuring",
+                "label": "Measuring",
+                "rank": 1
+              },
+              {
+                "id": "sewing-or-styling",
+                "label": "Sewing or styling",
+                "rank": 2
+              },
+              {
+                "id": "servicing-things",
+                "label": "Servicing things",
+                "rank": 3
+              },
+              {
+                "id": "explaining-concepts",
+                "label": "Explaining concepts",
+                "rank": 4
+              },
+              {
+                "id": "giving-advice-thats-valued",
+                "label": "Giving advice that’s valued",
+                "rank": 5
+              },
+              {
+                "id": "talking",
+                "label": "Talking",
+                "rank": 6
+              },
+              {
+                "id": "controlling-inventory",
+                "label": "Controlling inventory",
+                "rank": 7
+              },
+              {
+                "id": "using-excel-spreadsheets",
+                "label": "Using Excel spreadsheets",
+                "rank": 8
+              },
+              {
+                "id": "things-are-in-on-time",
+                "label": "Things are in on time",
+                "rank": 9
+              },
+              {
+                "id": "generating-new-ideas",
+                "label": "Generating new ideas",
+                "rank": 10
+              }
+            ],
+            "structuredData": {
+              "evidenceBySkill": [
+                {
+                  "canonicalKey": "measuring",
+                  "label": "Measuring",
+                  "categoryIds": [
+                    "realistic"
+                  ],
+                  "sourceSkillIds": [
+                    "realistic-measuring"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                },
+                {
+                  "canonicalKey": "sewing-or-styling",
+                  "label": "Sewing or styling",
+                  "categoryIds": [
+                    "realistic"
+                  ],
+                  "sourceSkillIds": [
+                    "realistic-sewing-or-styling"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                },
+                {
+                  "canonicalKey": "servicing-things",
+                  "label": "Servicing things",
+                  "categoryIds": [
+                    "realistic"
+                  ],
+                  "sourceSkillIds": [
+                    "realistic-servicing-things"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                },
+                {
+                  "canonicalKey": "explaining-concepts",
+                  "label": "Explaining concepts",
+                  "categoryIds": [
+                    "social"
+                  ],
+                  "sourceSkillIds": [
+                    "social-explaining-concepts"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                },
+                {
+                  "canonicalKey": "giving-advice-thats-valued",
+                  "label": "Giving advice that’s valued",
+                  "categoryIds": [
+                    "social"
+                  ],
+                  "sourceSkillIds": [
+                    "social-giving-advice-thats-valued"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                },
+                {
+                  "canonicalKey": "talking",
+                  "label": "Talking",
+                  "categoryIds": [
+                    "social"
+                  ],
+                  "sourceSkillIds": [
+                    "social-talking"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                },
+                {
+                  "canonicalKey": "controlling-inventory",
+                  "label": "Controlling inventory",
+                  "categoryIds": [
+                    "conventional"
+                  ],
+                  "sourceSkillIds": [
+                    "conventional-controlling-inventory"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                },
+                {
+                  "canonicalKey": "using-excel-spreadsheets",
+                  "label": "Using Excel spreadsheets",
+                  "categoryIds": [
+                    "conventional"
+                  ],
+                  "sourceSkillIds": [
+                    "conventional-using-excel-spreadsheets"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                },
+                {
+                  "canonicalKey": "things-are-in-on-time",
+                  "label": "Things are in on time",
+                  "categoryIds": [
+                    "conventional"
+                  ],
+                  "sourceSkillIds": [
+                    "conventional-things-are-in-on-time"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                },
+                {
+                  "canonicalKey": "generating-new-ideas",
+                  "label": "Generating new ideas",
+                  "categoryIds": [
+                    "artistic"
+                  ],
+                  "sourceSkillIds": [
+                    "artistic-generating-new-ideas"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                },
+                {
+                  "canonicalKey": "adapting",
+                  "label": "Adapting",
+                  "categoryIds": [
+                    "artistic"
+                  ],
+                  "sourceSkillIds": [
+                    "artistic-adapting"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                },
+                {
+                  "canonicalKey": "experimenting",
+                  "label": "Experimenting",
+                  "categoryIds": [
+                    "artistic"
+                  ],
+                  "sourceSkillIds": [
+                    "artistic-experimenting"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                },
+                {
+                  "canonicalKey": "developing-trust",
+                  "label": "Developing trust",
+                  "categoryIds": [
+                    "enterprising"
+                  ],
+                  "sourceSkillIds": [
+                    "enterprising-developing-trust"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                },
+                {
+                  "canonicalKey": "persuading",
+                  "label": "Persuading",
+                  "categoryIds": [
+                    "enterprising"
+                  ],
+                  "sourceSkillIds": [
+                    "enterprising-persuading"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                },
+                {
+                  "canonicalKey": "motivating-others",
+                  "label": "Motivating others",
+                  "categoryIds": [
+                    "enterprising"
+                  ],
+                  "sourceSkillIds": [
+                    "enterprising-motivating-others"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                },
+                {
+                  "canonicalKey": "problem-solving",
+                  "label": "Solving problems",
+                  "categoryIds": [
+                    "enterprising",
+                    "investigative"
+                  ],
+                  "sourceSkillIds": [
+                    "enterprising-solving-problems",
+                    "investigative-problem-solving"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                },
+                {
+                  "canonicalKey": "getting-information",
+                  "label": "Getting information",
+                  "categoryIds": [
+                    "investigative"
+                  ],
+                  "sourceSkillIds": [
+                    "investigative-getting-information"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                },
+                {
+                  "canonicalKey": "analyzing",
+                  "label": "Analyzing",
+                  "categoryIds": [
+                    "investigative"
+                  ],
+                  "sourceSkillIds": [
+                    "investigative-analyzing"
+                  ],
+                  "storyIds": [
+                    "story-1",
+                    "story-4",
+                    "story-5"
+                  ],
+                  "storyCount": 3
+                }
+              ],
+              "algorithmicTopFive": [],
+              "algorithmicTopTen": []
+            }
+          },
+          "updatedAt": "2026-11-16T16:29:49.608Z"
+        },
+        {
+          "moduleId": "teammates",
+          "status": "completed",
+          "startedAt": "2026-11-16T16:29:49.609Z",
+          "completedAt": "2026-11-16T16:29:49.609Z",
+          "responses": {
+            "selectedPainPoints": [
+              {
+                "id": "closed",
+                "type": "curriculum",
+                "label": "Closed off or difficult to connect with"
+              },
+              {
+                "id": "apologetic",
+                "type": "curriculum",
+                "label": "Overly apologetic or lacking confidence"
+              },
+              {
+                "id": "exhibits-low-self-image",
+                "type": "curriculum",
+                "label": "Frequently doubts their own ability or value"
+              },
+              {
+                "id": "controllers",
+                "type": "curriculum",
+                "label": "Tries to control other people or decisions"
+              },
+              {
+                "id": "ego",
+                "type": "curriculum",
+                "label": "Ego-driven or overly focused on themselves"
+              }
+            ],
+            "customPainPoints": [],
+            "attributes": [
+              {
+                "id": "attribute-0",
+                "sourcePainPointId": "closed",
+                "sourcePainPointLabel": "Closed off or difficult to connect with",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 1",
+                "description": "Participant test reflection",
+                "order": 0
+              },
+              {
+                "id": "attribute-1",
+                "sourcePainPointId": "apologetic",
+                "sourcePainPointLabel": "Overly apologetic or lacking confidence",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 2",
+                "description": "Participant test reflection",
+                "order": 1
+              },
+              {
+                "id": "attribute-2",
+                "sourcePainPointId": "exhibits-low-self-image",
+                "sourcePainPointLabel": "Frequently doubts their own ability or value",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 3",
+                "description": "Participant test reflection",
+                "order": 2
+              },
+              {
+                "id": "attribute-3",
+                "sourcePainPointId": "controllers",
+                "sourcePainPointLabel": "Tries to control other people or decisions",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 4",
+                "description": "Participant test reflection",
+                "order": 3
+              },
+              {
+                "id": "attribute-4",
+                "sourcePainPointId": "ego",
+                "sourcePainPointLabel": "Ego-driven or overly focused on themselves",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 5",
+                "description": "Participant test reflection",
+                "order": 4
+              }
+            ],
+            "finalizedAttributeIds": [
+              "attribute-0",
+              "attribute-1",
+              "attribute-2",
+              "attribute-3",
+              "attribute-4"
+            ],
+            "resumeScreen": "final",
+            "writingIndex": 0,
+            "finalizedAt": "2026-11-16T16:29:49.609Z"
+          },
+          "derivedResults": {
+            "topFiveTeammateAttributes": [
+              {
+                "id": "attribute-0",
+                "sourcePainPointId": "closed",
+                "sourcePainPointLabel": "Closed off or difficult to connect with",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 1",
+                "description": "Participant test reflection",
+                "order": 0
+              },
+              {
+                "id": "attribute-1",
+                "sourcePainPointId": "apologetic",
+                "sourcePainPointLabel": "Overly apologetic or lacking confidence",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 2",
+                "description": "Participant test reflection",
+                "order": 1
+              },
+              {
+                "id": "attribute-2",
+                "sourcePainPointId": "exhibits-low-self-image",
+                "sourcePainPointLabel": "Frequently doubts their own ability or value",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 3",
+                "description": "Participant test reflection",
+                "order": 2
+              },
+              {
+                "id": "attribute-3",
+                "sourcePainPointId": "controllers",
+                "sourcePainPointLabel": "Tries to control other people or decisions",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 4",
+                "description": "Participant test reflection",
+                "order": 3
+              },
+              {
+                "id": "attribute-4",
+                "sourcePainPointId": "ego",
+                "sourcePainPointLabel": "Ego-driven or overly focused on themselves",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 5",
+                "description": "Participant test reflection",
+                "order": 4
+              }
+            ],
+            "finalizedAttributeIds": [
+              "attribute-0",
+              "attribute-1",
+              "attribute-2",
+              "attribute-3",
+              "attribute-4"
+            ]
+          },
+          "result": {
+            "moduleId": "teammates",
+            "completedAt": "2026-11-16T16:29:49.609Z",
+            "highlights": [
+              "Helpful quality 1",
+              "Helpful quality 2",
+              "Helpful quality 3",
+              "Helpful quality 4",
+              "Helpful quality 5"
+            ],
+            "rankedItems": [
+              {
+                "id": "attribute-0",
+                "label": "Helpful quality 1",
+                "rank": 1
+              },
+              {
+                "id": "attribute-1",
+                "label": "Helpful quality 2",
+                "rank": 2
+              },
+              {
+                "id": "attribute-2",
+                "label": "Helpful quality 3",
+                "rank": 3
+              },
+              {
+                "id": "attribute-3",
+                "label": "Helpful quality 4",
+                "rank": 4
+              },
+              {
+                "id": "attribute-4",
+                "label": "Helpful quality 5",
+                "rank": 5
+              }
+            ],
+            "structuredData": {
+              "attributes": [
+                {
+                  "id": "attribute-0",
+                  "sourcePainPointId": "closed",
+                  "sourcePainPointLabel": "Closed off or difficult to connect with",
+                  "sourceType": "curriculum",
+                  "positiveAttribute": "Helpful quality 1",
+                  "description": "Participant test reflection",
+                  "order": 0
+                },
+                {
+                  "id": "attribute-1",
+                  "sourcePainPointId": "apologetic",
+                  "sourcePainPointLabel": "Overly apologetic or lacking confidence",
+                  "sourceType": "curriculum",
+                  "positiveAttribute": "Helpful quality 2",
+                  "description": "Participant test reflection",
+                  "order": 1
+                },
+                {
+                  "id": "attribute-2",
+                  "sourcePainPointId": "exhibits-low-self-image",
+                  "sourcePainPointLabel": "Frequently doubts their own ability or value",
+                  "sourceType": "curriculum",
+                  "positiveAttribute": "Helpful quality 3",
+                  "description": "Participant test reflection",
+                  "order": 2
+                },
+                {
+                  "id": "attribute-3",
+                  "sourcePainPointId": "controllers",
+                  "sourcePainPointLabel": "Tries to control other people or decisions",
+                  "sourceType": "curriculum",
+                  "positiveAttribute": "Helpful quality 4",
+                  "description": "Participant test reflection",
+                  "order": 3
+                },
+                {
+                  "id": "attribute-4",
+                  "sourcePainPointId": "ego",
+                  "sourcePainPointLabel": "Ego-driven or overly focused on themselves",
+                  "sourceType": "curriculum",
+                  "positiveAttribute": "Helpful quality 5",
+                  "description": "Participant test reflection",
+                  "order": 4
+                }
+              ]
+            }
+          },
+          "updatedAt": "2026-11-16T16:29:49.609Z"
+        },
+        {
+          "moduleId": "supervisor",
+          "status": "completed",
+          "startedAt": "2026-11-16T16:29:49.609Z",
+          "completedAt": "2026-11-16T16:29:49.609Z",
+          "responses": {
+            "selectedPainPoints": [
+              {
+                "id": "refusal-to-deal-with-or-admit-conflict",
+                "type": "curriculum",
+                "label": "Refusal to deal with or admit conflict"
+              },
+              {
+                "id": "thing-or-computer-centered-organization",
+                "type": "curriculum",
+                "label": "Prioritizes systems or technology over people"
+              },
+              {
+                "id": "performance-problems-unaddressed",
+                "type": "curriculum",
+                "label": "Performance problems unaddressed"
+              },
+              {
+                "id": "clock-watchers",
+                "type": "curriculum",
+                "label": "Overly focused on employees’ hours rather than contribution"
+              },
+              {
+                "id": "too-many-rules",
+                "type": "curriculum",
+                "label": "Too many rules"
+              }
+            ],
+            "customPainPoints": [],
+            "attributes": [
+              {
+                "id": "attribute-0",
+                "sourcePainPointId": "refusal-to-deal-with-or-admit-conflict",
+                "sourcePainPointLabel": "Refusal to deal with or admit conflict",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 1",
+                "description": "Participant test reflection",
+                "order": 0
+              },
+              {
+                "id": "attribute-1",
+                "sourcePainPointId": "thing-or-computer-centered-organization",
+                "sourcePainPointLabel": "Prioritizes systems or technology over people",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 2",
+                "description": "Participant test reflection",
+                "order": 1
+              },
+              {
+                "id": "attribute-2",
+                "sourcePainPointId": "performance-problems-unaddressed",
+                "sourcePainPointLabel": "Performance problems unaddressed",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 3",
+                "description": "Participant test reflection",
+                "order": 2
+              },
+              {
+                "id": "attribute-3",
+                "sourcePainPointId": "clock-watchers",
+                "sourcePainPointLabel": "Overly focused on employees’ hours rather than contribution",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 4",
+                "description": "Participant test reflection",
+                "order": 3
+              },
+              {
+                "id": "attribute-4",
+                "sourcePainPointId": "too-many-rules",
+                "sourcePainPointLabel": "Too many rules",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 5",
+                "description": "Participant test reflection",
+                "order": 4
+              }
+            ],
+            "finalizedAttributeIds": [
+              "attribute-0",
+              "attribute-1",
+              "attribute-2",
+              "attribute-3",
+              "attribute-4"
+            ],
+            "resumeScreen": "final",
+            "writingIndex": 0,
+            "finalizedAt": "2026-11-16T16:29:49.609Z"
+          },
+          "derivedResults": {
+            "topFiveSupervisorAttributes": [
+              {
+                "id": "attribute-0",
+                "sourcePainPointId": "refusal-to-deal-with-or-admit-conflict",
+                "sourcePainPointLabel": "Refusal to deal with or admit conflict",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 1",
+                "description": "Participant test reflection",
+                "order": 0
+              },
+              {
+                "id": "attribute-1",
+                "sourcePainPointId": "thing-or-computer-centered-organization",
+                "sourcePainPointLabel": "Prioritizes systems or technology over people",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 2",
+                "description": "Participant test reflection",
+                "order": 1
+              },
+              {
+                "id": "attribute-2",
+                "sourcePainPointId": "performance-problems-unaddressed",
+                "sourcePainPointLabel": "Performance problems unaddressed",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 3",
+                "description": "Participant test reflection",
+                "order": 2
+              },
+              {
+                "id": "attribute-3",
+                "sourcePainPointId": "clock-watchers",
+                "sourcePainPointLabel": "Overly focused on employees’ hours rather than contribution",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 4",
+                "description": "Participant test reflection",
+                "order": 3
+              },
+              {
+                "id": "attribute-4",
+                "sourcePainPointId": "too-many-rules",
+                "sourcePainPointLabel": "Too many rules",
+                "sourceType": "curriculum",
+                "positiveAttribute": "Helpful quality 5",
+                "description": "Participant test reflection",
+                "order": 4
+              }
+            ],
+            "finalizedAttributeIds": [
+              "attribute-0",
+              "attribute-1",
+              "attribute-2",
+              "attribute-3",
+              "attribute-4"
+            ]
+          },
+          "result": {
+            "moduleId": "supervisor",
+            "completedAt": "2026-11-16T16:29:49.609Z",
+            "highlights": [
+              "Helpful quality 1",
+              "Helpful quality 2",
+              "Helpful quality 3",
+              "Helpful quality 4",
+              "Helpful quality 5"
+            ],
+            "rankedItems": [
+              {
+                "id": "attribute-0",
+                "label": "Helpful quality 1",
+                "rank": 1
+              },
+              {
+                "id": "attribute-1",
+                "label": "Helpful quality 2",
+                "rank": 2
+              },
+              {
+                "id": "attribute-2",
+                "label": "Helpful quality 3",
+                "rank": 3
+              },
+              {
+                "id": "attribute-3",
+                "label": "Helpful quality 4",
+                "rank": 4
+              },
+              {
+                "id": "attribute-4",
+                "label": "Helpful quality 5",
+                "rank": 5
+              }
+            ],
+            "structuredData": {
+              "attributes": [
+                {
+                  "id": "attribute-0",
+                  "sourcePainPointId": "refusal-to-deal-with-or-admit-conflict",
+                  "sourcePainPointLabel": "Refusal to deal with or admit conflict",
+                  "sourceType": "curriculum",
+                  "positiveAttribute": "Helpful quality 1",
+                  "description": "Participant test reflection",
+                  "order": 0
+                },
+                {
+                  "id": "attribute-1",
+                  "sourcePainPointId": "thing-or-computer-centered-organization",
+                  "sourcePainPointLabel": "Prioritizes systems or technology over people",
+                  "sourceType": "curriculum",
+                  "positiveAttribute": "Helpful quality 2",
+                  "description": "Participant test reflection",
+                  "order": 1
+                },
+                {
+                  "id": "attribute-2",
+                  "sourcePainPointId": "performance-problems-unaddressed",
+                  "sourcePainPointLabel": "Performance problems unaddressed",
+                  "sourceType": "curriculum",
+                  "positiveAttribute": "Helpful quality 3",
+                  "description": "Participant test reflection",
+                  "order": 2
+                },
+                {
+                  "id": "attribute-3",
+                  "sourcePainPointId": "clock-watchers",
+                  "sourcePainPointLabel": "Overly focused on employees’ hours rather than contribution",
+                  "sourceType": "curriculum",
+                  "positiveAttribute": "Helpful quality 4",
+                  "description": "Participant test reflection",
+                  "order": 3
+                },
+                {
+                  "id": "attribute-4",
+                  "sourcePainPointId": "too-many-rules",
+                  "sourcePainPointLabel": "Too many rules",
+                  "sourceType": "curriculum",
+                  "positiveAttribute": "Helpful quality 5",
+                  "description": "Participant test reflection",
+                  "order": 4
+                }
+              ]
+            }
+          },
+          "updatedAt": "2026-11-16T16:29:49.609Z"
+        },
+        {
+          "moduleId": "values",
+          "status": "completed",
+          "startedAt": "2026-11-16T16:29:49.610Z",
+          "completedAt": "2026-11-16T16:29:49.610Z",
+          "responses": {
+            "pathwayUValues": [],
+            "selectedValueIds": [
+              "creativity",
+              "independence",
+              "your-faith",
+              "nurturing-others",
+              "beauty-art"
+            ],
+            "resumeScreen": "final",
+            "finalizedAt": "2026-11-16T16:29:49.610Z"
+          },
+          "derivedResults": {
+            "pathwayUValues": [],
+            "selectedValues": [
+              {
+                "id": "creativity",
+                "originalLabel": "Creativity",
+                "displayLabel": "Creativity",
+                "source": "lmu",
+                "order": 0
+              },
+              {
+                "id": "independence",
+                "originalLabel": "Independence",
+                "displayLabel": "Independence",
+                "source": "lmu",
+                "order": 1
+              },
+              {
+                "id": "your-faith",
+                "originalLabel": "Your faith",
+                "displayLabel": "Faith",
+                "source": "lmu",
+                "order": 2
+              },
+              {
+                "id": "nurturing-others",
+                "originalLabel": "Nurturing others",
+                "displayLabel": "Nurturing others",
+                "source": "lmu",
+                "order": 3
+              },
+              {
+                "id": "beauty-art",
+                "originalLabel": "Beauty/art",
+                "displayLabel": "Beauty and Art",
+                "source": "lmu",
+                "order": 4
+              }
+            ]
+          },
+          "result": {
+            "moduleId": "values",
+            "completedAt": "2026-11-16T16:29:49.610Z",
+            "highlights": [
+              "Creativity",
+              "Independence",
+              "Faith",
+              "Nurturing others",
+              "Beauty and Art"
+            ],
+            "rankedItems": [
+              {
+                "id": "creativity",
+                "label": "Creativity",
+                "rank": 1
+              },
+              {
+                "id": "independence",
+                "label": "Independence",
+                "rank": 2
+              },
+              {
+                "id": "your-faith",
+                "label": "Faith",
+                "rank": 3
+              },
+              {
+                "id": "nurturing-others",
+                "label": "Nurturing others",
+                "rank": 4
+              },
+              {
+                "id": "beauty-art",
+                "label": "Beauty and Art",
+                "rank": 5
+              }
+            ],
+            "structuredData": {
+              "pathwayUValues": [],
+              "selectedValues": [
+                {
+                  "id": "creativity",
+                  "originalLabel": "Creativity",
+                  "displayLabel": "Creativity",
+                  "source": "lmu",
+                  "order": 0
+                },
+                {
+                  "id": "independence",
+                  "originalLabel": "Independence",
+                  "displayLabel": "Independence",
+                  "source": "lmu",
+                  "order": 1
+                },
+                {
+                  "id": "your-faith",
+                  "originalLabel": "Your faith",
+                  "displayLabel": "Faith",
+                  "source": "lmu",
+                  "order": 2
+                },
+                {
+                  "id": "nurturing-others",
+                  "originalLabel": "Nurturing others",
+                  "displayLabel": "Nurturing others",
+                  "source": "lmu",
+                  "order": 3
+                },
+                {
+                  "id": "beauty-art",
+                  "originalLabel": "Beauty/art",
+                  "displayLabel": "Beauty and Art",
+                  "source": "lmu",
+                  "order": 4
+                }
+              ]
+            }
+          },
+          "updatedAt": "2026-11-16T16:29:49.610Z"
+        },
+        {
+          "moduleId": "growth",
+          "status": "completed",
+          "startedAt": "2026-11-16T16:29:49.610Z",
+          "completedAt": "2026-11-16T16:29:49.610Z",
+          "responses": {
+            "selectedCandidateIds": [
+              "professional-custom-1",
+              "professional-custom-2",
+              "training-custom-1",
+              "training-custom-2",
+              "challenge-custom-1",
+              "challenge-custom-2"
+            ],
+            "customCandidates": [
+              {
+                "id": "professional-custom-1",
+                "sourceCategory": "professional",
+                "sourceType": "custom",
+                "displayLabel": "My professional idea 1"
+              },
+              {
+                "id": "professional-custom-2",
+                "sourceCategory": "professional",
+                "sourceType": "custom",
+                "displayLabel": "My professional idea 2"
+              },
+              {
+                "id": "training-custom-1",
+                "sourceCategory": "training",
+                "sourceType": "custom",
+                "displayLabel": "My training idea 1"
+              },
+              {
+                "id": "training-custom-2",
+                "sourceCategory": "training",
+                "sourceType": "custom",
+                "displayLabel": "My training idea 2"
+              },
+              {
+                "id": "challenge-custom-1",
+                "sourceCategory": "challenge",
+                "sourceType": "custom",
+                "displayLabel": "My challenge idea 1"
+              },
+              {
+                "id": "challenge-custom-2",
+                "sourceCategory": "challenge",
+                "sourceType": "custom",
+                "displayLabel": "My challenge idea 2"
+              }
+            ],
+            "candidateDetails": {},
+            "completedAreas": [
+              "professional",
+              "training",
+              "challenge"
+            ],
+            "finalTopFiveIds": [
+              "professional-custom-1",
+              "professional-custom-2",
+              "training-custom-1",
+              "training-custom-2",
+              "challenge-custom-1"
+            ],
+            "resumeScreen": "final",
+            "growthEdges": {
+              "professional-custom-1": {
+                "level": "stretch",
+                "why": "I want to learn this."
+              },
+              "professional-custom-2": {
+                "level": "stretch",
+                "why": "I want to learn this."
+              },
+              "training-custom-1": {
+                "level": "stretch",
+                "why": "I want to learn this."
+              },
+              "training-custom-2": {
+                "level": "stretch",
+                "why": "I want to learn this."
+              },
+              "challenge-custom-1": {
+                "level": "stretch",
+                "why": "I want to learn this."
+              },
+              "challenge-custom-2": {
+                "level": "stretch",
+                "why": "I want to learn this."
+              }
+            },
+            "finalizedAt": "2026-11-16T16:29:49.610Z"
+          },
+          "derivedResults": {
+            "topFiveGrowthPriorities": [
+              {
+                "id": "professional-custom-1",
+                "sourceCategory": "professional",
+                "sourceType": "custom",
+                "displayLabel": "My professional idea 1",
+                "order": 0,
+                "growthEdge": "stretch",
+                "why": "I want to learn this."
+              },
+              {
+                "id": "professional-custom-2",
+                "sourceCategory": "professional",
+                "sourceType": "custom",
+                "displayLabel": "My professional idea 2",
+                "order": 1,
+                "growthEdge": "stretch",
+                "why": "I want to learn this."
+              },
+              {
+                "id": "training-custom-1",
+                "sourceCategory": "training",
+                "sourceType": "custom",
+                "displayLabel": "My training idea 1",
+                "order": 2,
+                "growthEdge": "stretch",
+                "why": "I want to learn this."
+              },
+              {
+                "id": "training-custom-2",
+                "sourceCategory": "training",
+                "sourceType": "custom",
+                "displayLabel": "My training idea 2",
+                "order": 3,
+                "growthEdge": "stretch",
+                "why": "I want to learn this."
+              },
+              {
+                "id": "challenge-custom-1",
+                "sourceCategory": "challenge",
+                "sourceType": "custom",
+                "displayLabel": "My challenge idea 1",
+                "order": 4,
+                "growthEdge": "stretch",
+                "why": "I want to learn this."
+              }
+            ]
+          },
+          "result": {
+            "moduleId": "growth",
+            "completedAt": "2026-11-16T16:29:49.610Z",
+            "highlights": [
+              "My professional idea 1",
+              "My professional idea 2",
+              "My training idea 1",
+              "My training idea 2",
+              "My challenge idea 1"
+            ],
+            "rankedItems": [
+              {
+                "id": "professional-custom-1",
+                "label": "My professional idea 1",
+                "rank": 1
+              },
+              {
+                "id": "professional-custom-2",
+                "label": "My professional idea 2",
+                "rank": 2
+              },
+              {
+                "id": "training-custom-1",
+                "label": "My training idea 1",
+                "rank": 3
+              },
+              {
+                "id": "training-custom-2",
+                "label": "My training idea 2",
+                "rank": 4
+              },
+              {
+                "id": "challenge-custom-1",
+                "label": "My challenge idea 1",
+                "rank": 5
+              }
+            ],
+            "structuredData": {
+              "priorities": [
+                {
+                  "id": "professional-custom-1",
+                  "sourceCategory": "professional",
+                  "sourceType": "custom",
+                  "displayLabel": "My professional idea 1",
+                  "order": 0,
+                  "growthEdge": "stretch",
+                  "why": "I want to learn this."
+                },
+                {
+                  "id": "professional-custom-2",
+                  "sourceCategory": "professional",
+                  "sourceType": "custom",
+                  "displayLabel": "My professional idea 2",
+                  "order": 1,
+                  "growthEdge": "stretch",
+                  "why": "I want to learn this."
+                },
+                {
+                  "id": "training-custom-1",
+                  "sourceCategory": "training",
+                  "sourceType": "custom",
+                  "displayLabel": "My training idea 1",
+                  "order": 2,
+                  "growthEdge": "stretch",
+                  "why": "I want to learn this."
+                },
+                {
+                  "id": "training-custom-2",
+                  "sourceCategory": "training",
+                  "sourceType": "custom",
+                  "displayLabel": "My training idea 2",
+                  "order": 3,
+                  "growthEdge": "stretch",
+                  "why": "I want to learn this."
+                },
+                {
+                  "id": "challenge-custom-1",
+                  "sourceCategory": "challenge",
+                  "sourceType": "custom",
+                  "displayLabel": "My challenge idea 1",
+                  "order": 4,
+                  "growthEdge": "stretch",
+                  "why": "I want to learn this."
+                }
+              ]
+            }
+          },
+          "updatedAt": "2026-11-16T16:29:49.611Z"
+        },
+        {
+          "moduleId": "location",
+          "status": "completed",
+          "startedAt": "2026-11-16T16:29:49.611Z",
+          "completedAt": "2026-11-16T16:29:49.611Z",
+          "responses": {
+            "locations": [
+              {
+                "id": "location-1",
+                "label": "Place 1",
+                "prioritizedReasons": [
+                  {
+                    "id": "family",
+                    "label": "Family",
+                    "priority": 1
+                  }
+                ],
+                "order": 0
+              },
+              {
+                "id": "location-2",
+                "label": "Place 2",
+                "prioritizedReasons": [
+                  {
+                    "id": "family",
+                    "label": "Family",
+                    "priority": 1
+                  }
+                ],
+                "order": 1
+              },
+              {
+                "id": "location-3",
+                "label": "Place 3",
+                "prioritizedReasons": [
+                  {
+                    "id": "family",
+                    "label": "Family",
+                    "priority": 1
+                  }
+                ],
+                "order": 2
+              }
+            ],
+            "constraints": [],
+            "resumeScreen": "final",
+            "relocationOpenness": "regional",
+            "primaryLocationId": "location-1",
+            "finalizedAt": "2026-11-16T16:29:49.611Z"
+          },
+          "derivedResults": {
+            "relocationOpenness": "regional",
+            "primaryLocationId": "location-1",
+            "locations": [
+              {
+                "id": "location-1",
+                "label": "Place 1",
+                "prioritizedReasons": [
+                  {
+                    "id": "family",
+                    "label": "Family",
+                    "priority": 1
+                  }
+                ],
+                "order": 0
+              },
+              {
+                "id": "location-2",
+                "label": "Place 2",
+                "prioritizedReasons": [
+                  {
+                    "id": "family",
+                    "label": "Family",
+                    "priority": 1
+                  }
+                ],
+                "order": 1
+              },
+              {
+                "id": "location-3",
+                "label": "Place 3",
+                "prioritizedReasons": [
+                  {
+                    "id": "family",
+                    "label": "Family",
+                    "priority": 1
+                  }
+                ],
+                "order": 2
+              }
+            ]
+          },
+          "result": {
+            "moduleId": "location",
+            "completedAt": "2026-11-16T16:29:49.611Z",
+            "highlights": [
+              "I would consider relocating within my current region.",
+              "Place 1",
+              "Place 2",
+              "Place 3"
+            ],
+            "rankedItems": [
+              {
+                "id": "location-1",
+                "label": "Place 1",
+                "rank": 1
+              },
+              {
+                "id": "location-2",
+                "label": "Place 2",
+                "rank": 2
+              },
+              {
+                "id": "location-3",
+                "label": "Place 3",
+                "rank": 3
+              }
+            ],
+            "structuredData": {
+              "relocationOpenness": "regional",
+              "primaryLocationId": "location-1",
+              "locations": [
+                {
+                  "id": "location-1",
+                  "label": "Place 1",
+                  "prioritizedReasons": [
+                    {
+                      "id": "family",
+                      "label": "Family",
+                      "priority": 1
+                    }
+                  ],
+                  "order": 0
+                },
+                {
+                  "id": "location-2",
+                  "label": "Place 2",
+                  "prioritizedReasons": [
+                    {
+                      "id": "family",
+                      "label": "Family",
+                      "priority": 1
+                    }
+                  ],
+                  "order": 1
+                },
+                {
+                  "id": "location-3",
+                  "label": "Place 3",
+                  "prioritizedReasons": [
+                    {
+                      "id": "family",
+                      "label": "Family",
+                      "priority": 1
+                    }
+                  ],
+                  "order": 2
+                }
+              ],
+              "constraints": []
+            }
+          },
+          "updatedAt": "2026-11-16T16:29:49.611Z"
+        },
+        {
+          "moduleId": "x-factor",
+          "status": "completed",
+          "startedAt": "2026-11-16T16:29:49.612Z",
+          "completedAt": "2026-11-16T16:29:49.612Z",
+          "responses": {
+            "responsesByQuestion": {
+              "tools": [
+                {
+                  "id": "tools-1",
+                  "questionId": "tools",
+                  "label": "My Tools & Technology"
+                }
+              ],
+              "processes": [
+                {
+                  "id": "processes-1",
+                  "questionId": "processes",
+                  "label": "My Processes & Systems"
+                }
+              ],
+              "people": [
+                {
+                  "id": "people-1",
+                  "questionId": "people",
+                  "label": "My People & Groups You Know"
+                }
+              ],
+              "training-have": [
+                {
+                  "id": "training-have-1",
+                  "questionId": "training-have",
+                  "label": "My Training You Already Have"
+                }
+              ],
+              "hobbies": [
+                {
+                  "id": "hobbies-1",
+                  "questionId": "hobbies",
+                  "label": "My Hobbies"
+                }
+              ],
+              "difference": [
+                {
+                  "id": "difference-1",
+                  "questionId": "difference",
+                  "label": "My Ways You Make a Difference"
+                }
+              ],
+              "interests": [
+                {
+                  "id": "interests-1",
+                  "questionId": "interests",
+                  "label": "My Areas That Interest You"
+                }
+              ],
+              "training-want": [
+                {
+                  "id": "training-want-1",
+                  "questionId": "training-want",
+                  "label": "My Training You Want"
+                }
+              ]
+            },
+            "questionIndex": 0,
+            "localRankingQuestionIndex": 0,
+            "localDrafts": {},
+            "localRankings": {
+              "tools": [
+                "tools-1"
+              ],
+              "processes": [
+                "processes-1"
+              ],
+              "people": [
+                "people-1"
+              ],
+              "training-have": [
+                "training-have-1"
+              ],
+              "hobbies": [
+                "hobbies-1"
+              ],
+              "difference": [
+                "difference-1"
+              ],
+              "interests": [
+                "interests-1"
+              ],
+              "training-want": [
+                "training-want-1"
+              ]
+            },
+            "globalGroups": [
+              {
+                "id": "global-heads-1",
+                "phase": "initial",
+                "itemIds": [
+                  "tools-1",
+                  "processes-1",
+                  "people-1",
+                  "training-have-1"
+                ]
+              },
+              {
+                "id": "global-heads-2",
+                "phase": "initial",
+                "itemIds": [
+                  "hobbies-1",
+                  "difference-1",
+                  "interests-1",
+                  "training-want-1"
+                ]
+              }
+            ],
+            "globalRankings": [
+              {
+                "groupId": "global-heads-1",
+                "orderedItemIds": [
+                  "tools-1",
+                  "processes-1",
+                  "people-1",
+                  "training-have-1"
+                ]
+              },
+              {
+                "groupId": "global-heads-2",
+                "orderedItemIds": [
+                  "hobbies-1",
+                  "difference-1",
+                  "interests-1",
+                  "training-want-1"
+                ]
+              }
+            ],
+            "globalDrafts": {},
+            "derivedRelationships": [],
+            "activeStackHeads": [],
+            "eliminatedFromTopFour": [],
+            "eliminatedFromTopEight": [],
+            "algorithmicTopFour": [
+              "tools-1",
+              "hobbies-1",
+              "processes-1",
+              "difference-1"
+            ],
+            "algorithmicTopEight": [
+              "tools-1",
+              "hobbies-1",
+              "processes-1",
+              "difference-1",
+              "people-1",
+              "interests-1",
+              "training-have-1",
+              "training-want-1"
+            ],
+            "finalTopFour": [
+              "tools-1",
+              "hobbies-1",
+              "processes-1",
+              "difference-1"
+            ],
+            "finalTopEight": [
+              "tools-1",
+              "hobbies-1",
+              "processes-1",
+              "difference-1",
+              "people-1",
+              "interests-1",
+              "training-have-1",
+              "training-want-1"
+            ],
+            "participantInteractions": 0,
+            "resumeScreen": "final",
+            "sorted": [
+              "tools-1",
+              "hobbies-1",
+              "processes-1",
+              "difference-1",
+              "people-1",
+              "interests-1",
+              "training-have-1",
+              "training-want-1"
+            ],
+            "relationships": [
+              {
+                "winnerId": "tools-1",
+                "loserId": "processes-1",
+                "inferred": false
+              },
+              {
+                "winnerId": "tools-1",
+                "loserId": "people-1",
+                "inferred": false
+              },
+              {
+                "winnerId": "tools-1",
+                "loserId": "training-have-1",
+                "inferred": false
+              },
+              {
+                "winnerId": "processes-1",
+                "loserId": "people-1",
+                "inferred": false
+              },
+              {
+                "winnerId": "processes-1",
+                "loserId": "training-have-1",
+                "inferred": false
+              },
+              {
+                "winnerId": "people-1",
+                "loserId": "training-have-1",
+                "inferred": false
+              },
+              {
+                "winnerId": "hobbies-1",
+                "loserId": "difference-1",
+                "inferred": false
+              },
+              {
+                "winnerId": "hobbies-1",
+                "loserId": "interests-1",
+                "inferred": false
+              },
+              {
+                "winnerId": "hobbies-1",
+                "loserId": "training-want-1",
+                "inferred": false
+              },
+              {
+                "winnerId": "difference-1",
+                "loserId": "interests-1",
+                "inferred": false
+              },
+              {
+                "winnerId": "difference-1",
+                "loserId": "training-want-1",
+                "inferred": false
+              },
+              {
+                "winnerId": "interests-1",
+                "loserId": "training-want-1",
+                "inferred": false
+              }
+            ],
+            "above": {
+              "tools-1": 0,
+              "processes-1": 1,
+              "people-1": 2,
+              "training-have-1": 3,
+              "hobbies-1": 0,
+              "difference-1": 1,
+              "interests-1": 2,
+              "training-want-1": 3
+            },
+            "finalizedAt": "2026-11-16T16:29:49.612Z"
+          },
+          "derivedResults": {
+            "algorithmicTopFour": [
+              "tools-1",
+              "hobbies-1",
+              "processes-1",
+              "difference-1"
+            ],
+            "algorithmicTopEight": [
+              "tools-1",
+              "hobbies-1",
+              "processes-1",
+              "difference-1",
+              "people-1",
+              "interests-1",
+              "training-have-1",
+              "training-want-1"
+            ],
+            "finalTopFour": [
+              "tools-1",
+              "hobbies-1",
+              "processes-1",
+              "difference-1"
+            ],
+            "finalTopEight": [
+              "tools-1",
+              "hobbies-1",
+              "processes-1",
+              "difference-1",
+              "people-1",
+              "interests-1",
+              "training-have-1",
+              "training-want-1"
+            ],
+            "relationships": []
+          },
+          "result": {
+            "moduleId": "x-factor",
+            "completedAt": "2026-11-16T16:29:49.612Z",
+            "highlights": [
+              "My Tools & Technology",
+              "My Hobbies",
+              "My Processes & Systems",
+              "My Ways You Make a Difference"
+            ],
+            "rankedItems": [
+              {
+                "id": "tools-1",
+                "label": "My Tools & Technology",
+                "rank": 1
+              },
+              {
+                "id": "hobbies-1",
+                "label": "My Hobbies",
+                "rank": 2
+              },
+              {
+                "id": "processes-1",
+                "label": "My Processes & Systems",
+                "rank": 3
+              },
+              {
+                "id": "difference-1",
+                "label": "My Ways You Make a Difference",
+                "rank": 4
+              }
+            ],
+            "structuredData": {
+              "xFactors": [
+                {
+                  "id": "tools-1",
+                  "questionId": "tools",
+                  "label": "My Tools & Technology",
+                  "localRank": 1,
+                  "sourceQuestion": "Tools & Technology",
+                  "algorithmicGlobalRank": 1,
+                  "finalRank": 1,
+                  "originalStack": [
+                    "tools-1"
+                  ]
+                },
+                {
+                  "id": "hobbies-1",
+                  "questionId": "hobbies",
+                  "label": "My Hobbies",
+                  "localRank": 1,
+                  "sourceQuestion": "Hobbies",
+                  "algorithmicGlobalRank": 2,
+                  "finalRank": 2,
+                  "originalStack": [
+                    "hobbies-1"
+                  ]
+                },
+                {
+                  "id": "processes-1",
+                  "questionId": "processes",
+                  "label": "My Processes & Systems",
+                  "localRank": 1,
+                  "sourceQuestion": "Processes & Systems",
+                  "algorithmicGlobalRank": 3,
+                  "finalRank": 3,
+                  "originalStack": [
+                    "processes-1"
+                  ]
+                },
+                {
+                  "id": "difference-1",
+                  "questionId": "difference",
+                  "label": "My Ways You Make a Difference",
+                  "localRank": 1,
+                  "sourceQuestion": "Ways You Make a Difference",
+                  "algorithmicGlobalRank": 4,
+                  "finalRank": 4,
+                  "originalStack": [
+                    "difference-1"
+                  ]
+                },
+                {
+                  "id": "people-1",
+                  "questionId": "people",
+                  "label": "My People & Groups You Know",
+                  "localRank": 1,
+                  "sourceQuestion": "People & Groups You Know",
+                  "algorithmicGlobalRank": 5,
+                  "finalRank": 5,
+                  "originalStack": [
+                    "people-1"
+                  ]
+                },
+                {
+                  "id": "interests-1",
+                  "questionId": "interests",
+                  "label": "My Areas That Interest You",
+                  "localRank": 1,
+                  "sourceQuestion": "Areas That Interest You",
+                  "algorithmicGlobalRank": 6,
+                  "finalRank": 6,
+                  "originalStack": [
+                    "interests-1"
+                  ]
+                },
+                {
+                  "id": "training-have-1",
+                  "questionId": "training-have",
+                  "label": "My Training You Already Have",
+                  "localRank": 1,
+                  "sourceQuestion": "Training You Already Have",
+                  "algorithmicGlobalRank": 7,
+                  "finalRank": 7,
+                  "originalStack": [
+                    "training-have-1"
+                  ]
+                },
+                {
+                  "id": "training-want-1",
+                  "questionId": "training-want",
+                  "label": "My Training You Want",
+                  "localRank": 1,
+                  "sourceQuestion": "Training You Want",
+                  "algorithmicGlobalRank": 8,
+                  "finalRank": 8,
+                  "originalStack": [
+                    "training-want-1"
+                  ]
+                }
+              ],
+              "localRankings": {
+                "tools": [
+                  "tools-1"
+                ],
+                "processes": [
+                  "processes-1"
+                ],
+                "people": [
+                  "people-1"
+                ],
+                "training-have": [
+                  "training-have-1"
+                ],
+                "hobbies": [
+                  "hobbies-1"
+                ],
+                "difference": [
+                  "difference-1"
+                ],
+                "interests": [
+                  "interests-1"
+                ],
+                "training-want": [
+                  "training-want-1"
+                ]
+              },
+              "relationships": []
+            }
+          },
+          "updatedAt": "2026-11-16T16:29:49.612Z"
+        },
+        {
+          "moduleId": "salary",
+          "status": "completed",
+          "startedAt": "2026-11-16T16:29:49.613Z",
+          "completedAt": "2026-11-16T16:29:49.613Z",
+          "responses": {
+            "currency": "USD",
+            "compensationPeriod": "annual",
+            "futureFactors": [],
+            "resumeScreen": "final",
+            "financialFloor": 50000,
+            "fiveYearGoal": 40000,
+            "significantChange": "no",
+            "advisorRelationship": "none",
+            "finalizedAt": "2026-11-16T16:29:49.613Z",
+            "tradeoffVersion": 1,
+            "tradeoffScenarios": [
+              {
+                "id": "salary-tradeoff-v1-skills",
+                "domain": "skills",
+                "domainLabel": "Transferable Skills",
+                "contextLabels": [
+                  "Measuring",
+                  "Sewing or styling"
+                ],
+                "sourceCompletedAt": "2026-11-16T16:29:49.608Z",
+                "optionA": {
+                  "amount": 51000,
+                  "alignment": "stronger",
+                  "description": "Regularly uses strengths you identified, including “Measuring” and “Sewing or styling”."
+                },
+                "optionB": {
+                  "amount": 53000,
+                  "alignment": "weaker",
+                  "description": "Offers less regular opportunity to use strengths such as “Measuring” and “Sewing or styling”."
+                },
+                "choice": "a",
+                "difficulty": "somewhat",
+                "why": "Test comparison."
+              },
+              {
+                "id": "salary-tradeoff-v1-growth",
+                "domain": "growth",
+                "domainLabel": "Growth",
+                "contextLabels": [
+                  "My professional idea 1",
+                  "My professional idea 2"
+                ],
+                "sourceCompletedAt": "2026-11-16T16:29:49.610Z",
+                "optionA": {
+                  "amount": 55000,
+                  "alignment": "weaker",
+                  "description": "Provides less opportunity to develop in “My professional idea 1” and “My professional idea 2”."
+                },
+                "optionB": {
+                  "amount": 52000,
+                  "alignment": "stronger",
+                  "description": "Provides meaningful opportunity to grow in “My professional idea 1” and “My professional idea 2”."
+                },
+                "choice": "a",
+                "difficulty": "somewhat",
+                "why": "Test comparison."
+              },
+              {
+                "id": "salary-tradeoff-v1-location",
+                "domain": "location",
+                "domainLabel": "Location",
+                "contextLabels": [
+                  "Place 1",
+                  "Family"
+                ],
+                "sourceCompletedAt": "2026-11-16T16:29:49.611Z",
+                "optionA": {
+                  "amount": 51000,
+                  "alignment": "stronger",
+                  "description": "Fits what you identified about where you want to live and work, including “Place 1” and “Family”."
+                },
+                "optionB": {
+                  "amount": 56000,
+                  "alignment": "weaker",
+                  "description": "Fits your identified location preferences significantly less well."
+                },
+                "choice": "a",
+                "difficulty": "somewhat",
+                "why": "Test comparison."
+              },
+              {
+                "id": "salary-tradeoff-v1-values",
+                "domain": "values",
+                "domainLabel": "Values",
+                "contextLabels": [
+                  "Creativity",
+                  "Independence"
+                ],
+                "sourceCompletedAt": "2026-11-16T16:29:49.610Z",
+                "optionA": {
+                  "amount": 56000,
+                  "alignment": "weaker",
+                  "description": "Offers less alignment with values such as “Creativity” and “Independence”."
+                },
+                "optionB": {
+                  "amount": 53000,
+                  "alignment": "stronger",
+                  "description": "Aligns strongly with values you identified, including “Creativity” and “Independence”."
+                },
+                "choice": "a",
+                "difficulty": "somewhat",
+                "why": "Test comparison."
+              },
+              {
+                "id": "salary-tradeoff-v1-x-factor",
+                "domain": "x-factor",
+                "domainLabel": "X-Factor",
+                "contextLabels": [
+                  "My Tools & Technology",
+                  "My Hobbies"
+                ],
+                "sourceCompletedAt": "2026-11-16T16:29:49.612Z",
+                "optionA": {
+                  "amount": 53000,
+                  "alignment": "stronger",
+                  "description": "Makes regular room for X-Factors you identified, including “My Tools & Technology” and “My Hobbies”."
+                },
+                "optionB": {
+                  "amount": 57000,
+                  "alignment": "weaker",
+                  "description": "Makes less regular use of X-Factors such as “My Tools & Technology” and “My Hobbies”."
+                },
+                "choice": "a",
+                "difficulty": "somewhat",
+                "why": "Test comparison."
+              },
+              {
+                "id": "salary-tradeoff-v1-teammates",
+                "domain": "teammates",
+                "domainLabel": "Teammates",
+                "contextLabels": [
+                  "Helpful quality 1",
+                  "Helpful quality 2"
+                ],
+                "sourceCompletedAt": "2026-11-16T16:29:49.609Z",
+                "optionA": {
+                  "amount": 54000,
+                  "alignment": "weaker",
+                  "description": "Offers less alignment with the teammate qualities you identified."
+                },
+                "optionB": {
+                  "amount": 52000,
+                  "alignment": "stronger",
+                  "description": "Offers a teammate environment aligned with “Helpful quality 1” and “Helpful quality 2”."
+                },
+                "choice": "a",
+                "difficulty": "somewhat",
+                "why": "Test comparison."
+              }
+            ],
+            "compensationReflection": "Keep my priorities in perspective."
+          },
+          "derivedResults": {
+            "currency": "USD",
+            "compensationPeriod": "annual",
+            "financialFloor": 50000,
+            "fiveYearGoal": 40000,
+            "tradeoffScenarios": [
+              {
+                "id": "salary-tradeoff-v1-skills",
+                "domain": "skills",
+                "domainLabel": "Transferable Skills",
+                "contextLabels": [
+                  "Measuring",
+                  "Sewing or styling"
+                ],
+                "sourceCompletedAt": "2026-11-16T16:29:49.608Z",
+                "optionA": {
+                  "amount": 51000,
+                  "alignment": "stronger",
+                  "description": "Regularly uses strengths you identified, including “Measuring” and “Sewing or styling”."
+                },
+                "optionB": {
+                  "amount": 53000,
+                  "alignment": "weaker",
+                  "description": "Offers less regular opportunity to use strengths such as “Measuring” and “Sewing or styling”."
+                },
+                "choice": "a",
+                "difficulty": "somewhat",
+                "why": "Test comparison."
+              },
+              {
+                "id": "salary-tradeoff-v1-growth",
+                "domain": "growth",
+                "domainLabel": "Growth",
+                "contextLabels": [
+                  "My professional idea 1",
+                  "My professional idea 2"
+                ],
+                "sourceCompletedAt": "2026-11-16T16:29:49.610Z",
+                "optionA": {
+                  "amount": 55000,
+                  "alignment": "weaker",
+                  "description": "Provides less opportunity to develop in “My professional idea 1” and “My professional idea 2”."
+                },
+                "optionB": {
+                  "amount": 52000,
+                  "alignment": "stronger",
+                  "description": "Provides meaningful opportunity to grow in “My professional idea 1” and “My professional idea 2”."
+                },
+                "choice": "a",
+                "difficulty": "somewhat",
+                "why": "Test comparison."
+              },
+              {
+                "id": "salary-tradeoff-v1-location",
+                "domain": "location",
+                "domainLabel": "Location",
+                "contextLabels": [
+                  "Place 1",
+                  "Family"
+                ],
+                "sourceCompletedAt": "2026-11-16T16:29:49.611Z",
+                "optionA": {
+                  "amount": 51000,
+                  "alignment": "stronger",
+                  "description": "Fits what you identified about where you want to live and work, including “Place 1” and “Family”."
+                },
+                "optionB": {
+                  "amount": 56000,
+                  "alignment": "weaker",
+                  "description": "Fits your identified location preferences significantly less well."
+                },
+                "choice": "a",
+                "difficulty": "somewhat",
+                "why": "Test comparison."
+              },
+              {
+                "id": "salary-tradeoff-v1-values",
+                "domain": "values",
+                "domainLabel": "Values",
+                "contextLabels": [
+                  "Creativity",
+                  "Independence"
+                ],
+                "sourceCompletedAt": "2026-11-16T16:29:49.610Z",
+                "optionA": {
+                  "amount": 56000,
+                  "alignment": "weaker",
+                  "description": "Offers less alignment with values such as “Creativity” and “Independence”."
+                },
+                "optionB": {
+                  "amount": 53000,
+                  "alignment": "stronger",
+                  "description": "Aligns strongly with values you identified, including “Creativity” and “Independence”."
+                },
+                "choice": "a",
+                "difficulty": "somewhat",
+                "why": "Test comparison."
+              },
+              {
+                "id": "salary-tradeoff-v1-x-factor",
+                "domain": "x-factor",
+                "domainLabel": "X-Factor",
+                "contextLabels": [
+                  "My Tools & Technology",
+                  "My Hobbies"
+                ],
+                "sourceCompletedAt": "2026-11-16T16:29:49.612Z",
+                "optionA": {
+                  "amount": 53000,
+                  "alignment": "stronger",
+                  "description": "Makes regular room for X-Factors you identified, including “My Tools & Technology” and “My Hobbies”."
+                },
+                "optionB": {
+                  "amount": 57000,
+                  "alignment": "weaker",
+                  "description": "Makes less regular use of X-Factors such as “My Tools & Technology” and “My Hobbies”."
+                },
+                "choice": "a",
+                "difficulty": "somewhat",
+                "why": "Test comparison."
+              },
+              {
+                "id": "salary-tradeoff-v1-teammates",
+                "domain": "teammates",
+                "domainLabel": "Teammates",
+                "contextLabels": [
+                  "Helpful quality 1",
+                  "Helpful quality 2"
+                ],
+                "sourceCompletedAt": "2026-11-16T16:29:49.609Z",
+                "optionA": {
+                  "amount": 54000,
+                  "alignment": "weaker",
+                  "description": "Offers less alignment with the teammate qualities you identified."
+                },
+                "optionB": {
+                  "amount": 52000,
+                  "alignment": "stronger",
+                  "description": "Offers a teammate environment aligned with “Helpful quality 1” and “Helpful quality 2”."
+                },
+                "choice": "a",
+                "difficulty": "somewhat",
+                "why": "Test comparison."
+              }
+            ],
+            "compensationReflection": "Keep my priorities in perspective."
+          },
+          "result": {
+            "moduleId": "salary",
+            "completedAt": "2026-11-16T16:29:49.613Z",
+            "highlights": [
+              "USD 50000",
+              "USD 40000"
+            ],
+            "rankedItems": [],
+            "structuredData": {
+              "currency": "USD",
+              "compensationPeriod": "annual",
+              "futureFactors": [],
+              "resumeScreen": "final",
+              "financialFloor": 50000,
+              "fiveYearGoal": 40000,
+              "significantChange": "no",
+              "advisorRelationship": "none",
+              "finalizedAt": "2026-11-16T16:29:49.613Z",
+              "tradeoffVersion": 1,
+              "tradeoffScenarios": [
+                {
+                  "id": "salary-tradeoff-v1-skills",
+                  "domain": "skills",
+                  "domainLabel": "Transferable Skills",
+                  "contextLabels": [
+                    "Measuring",
+                    "Sewing or styling"
+                  ],
+                  "sourceCompletedAt": "2026-11-16T16:29:49.608Z",
+                  "optionA": {
+                    "amount": 51000,
+                    "alignment": "stronger",
+                    "description": "Regularly uses strengths you identified, including “Measuring” and “Sewing or styling”."
+                  },
+                  "optionB": {
+                    "amount": 53000,
+                    "alignment": "weaker",
+                    "description": "Offers less regular opportunity to use strengths such as “Measuring” and “Sewing or styling”."
+                  },
+                  "choice": "a",
+                  "difficulty": "somewhat",
+                  "why": "Test comparison."
+                },
+                {
+                  "id": "salary-tradeoff-v1-growth",
+                  "domain": "growth",
+                  "domainLabel": "Growth",
+                  "contextLabels": [
+                    "My professional idea 1",
+                    "My professional idea 2"
+                  ],
+                  "sourceCompletedAt": "2026-11-16T16:29:49.610Z",
+                  "optionA": {
+                    "amount": 55000,
+                    "alignment": "weaker",
+                    "description": "Provides less opportunity to develop in “My professional idea 1” and “My professional idea 2”."
+                  },
+                  "optionB": {
+                    "amount": 52000,
+                    "alignment": "stronger",
+                    "description": "Provides meaningful opportunity to grow in “My professional idea 1” and “My professional idea 2”."
+                  },
+                  "choice": "a",
+                  "difficulty": "somewhat",
+                  "why": "Test comparison."
+                },
+                {
+                  "id": "salary-tradeoff-v1-location",
+                  "domain": "location",
+                  "domainLabel": "Location",
+                  "contextLabels": [
+                    "Place 1",
+                    "Family"
+                  ],
+                  "sourceCompletedAt": "2026-11-16T16:29:49.611Z",
+                  "optionA": {
+                    "amount": 51000,
+                    "alignment": "stronger",
+                    "description": "Fits what you identified about where you want to live and work, including “Place 1” and “Family”."
+                  },
+                  "optionB": {
+                    "amount": 56000,
+                    "alignment": "weaker",
+                    "description": "Fits your identified location preferences significantly less well."
+                  },
+                  "choice": "a",
+                  "difficulty": "somewhat",
+                  "why": "Test comparison."
+                },
+                {
+                  "id": "salary-tradeoff-v1-values",
+                  "domain": "values",
+                  "domainLabel": "Values",
+                  "contextLabels": [
+                    "Creativity",
+                    "Independence"
+                  ],
+                  "sourceCompletedAt": "2026-11-16T16:29:49.610Z",
+                  "optionA": {
+                    "amount": 56000,
+                    "alignment": "weaker",
+                    "description": "Offers less alignment with values such as “Creativity” and “Independence”."
+                  },
+                  "optionB": {
+                    "amount": 53000,
+                    "alignment": "stronger",
+                    "description": "Aligns strongly with values you identified, including “Creativity” and “Independence”."
+                  },
+                  "choice": "a",
+                  "difficulty": "somewhat",
+                  "why": "Test comparison."
+                },
+                {
+                  "id": "salary-tradeoff-v1-x-factor",
+                  "domain": "x-factor",
+                  "domainLabel": "X-Factor",
+                  "contextLabels": [
+                    "My Tools & Technology",
+                    "My Hobbies"
+                  ],
+                  "sourceCompletedAt": "2026-11-16T16:29:49.612Z",
+                  "optionA": {
+                    "amount": 53000,
+                    "alignment": "stronger",
+                    "description": "Makes regular room for X-Factors you identified, including “My Tools & Technology” and “My Hobbies”."
+                  },
+                  "optionB": {
+                    "amount": 57000,
+                    "alignment": "weaker",
+                    "description": "Makes less regular use of X-Factors such as “My Tools & Technology” and “My Hobbies”."
+                  },
+                  "choice": "a",
+                  "difficulty": "somewhat",
+                  "why": "Test comparison."
+                },
+                {
+                  "id": "salary-tradeoff-v1-teammates",
+                  "domain": "teammates",
+                  "domainLabel": "Teammates",
+                  "contextLabels": [
+                    "Helpful quality 1",
+                    "Helpful quality 2"
+                  ],
+                  "sourceCompletedAt": "2026-11-16T16:29:49.609Z",
+                  "optionA": {
+                    "amount": 54000,
+                    "alignment": "weaker",
+                    "description": "Offers less alignment with the teammate qualities you identified."
+                  },
+                  "optionB": {
+                    "amount": 52000,
+                    "alignment": "stronger",
+                    "description": "Offers a teammate environment aligned with “Helpful quality 1” and “Helpful quality 2”."
+                  },
+                  "choice": "a",
+                  "difficulty": "somewhat",
+                  "why": "Test comparison."
+                }
+              ],
+              "compensationReflection": "Keep my priorities in perspective."
+            }
+          },
+          "updatedAt": "2026-11-16T16:29:49.613Z"
+        },
+        {
+          "moduleId": "current-motivator-rankings",
+          "status": "completed",
+          "startedAt": "2026-11-16T16:29:49.616Z",
+          "completedAt": "2026-11-16T16:29:49.616Z",
+          "responses": {
+            "orderedMotivatorIds": [
+              "skills",
+              "location",
+              "teammates",
+              "supervisor",
+              "growth",
+              "values",
+              "x-factor",
+              "salary"
+            ],
+            "topPriorityReflection": "My test priorities.",
+            "finalizedAt": "2026-11-16T16:29:49.615Z",
+            "resumeScreen": "final"
+          },
+          "derivedResults": {
+            "orderedMotivatorIds": [
+              "skills",
+              "location",
+              "teammates",
+              "supervisor",
+              "growth",
+              "values",
+              "x-factor",
+              "salary"
+            ],
+            "topPriorityReflection": "My test priorities."
+          },
+          "result": {
+            "moduleId": "current-motivator-rankings",
+            "completedAt": "2026-11-16T16:29:49.616Z",
+            "highlights": [
+              "Skills",
+              "Location",
+              "Teammates",
+              "Supervisor",
+              "Growth",
+              "Values",
+              "X-Factor",
+              "Salary"
+            ],
+            "rankedItems": [
+              {
+                "id": "skills",
+                "label": "Skills",
+                "rank": 1
+              },
+              {
+                "id": "location",
+                "label": "Location",
+                "rank": 2
+              },
+              {
+                "id": "teammates",
+                "label": "Teammates",
+                "rank": 3
+              },
+              {
+                "id": "supervisor",
+                "label": "Supervisor",
+                "rank": 4
+              },
+              {
+                "id": "growth",
+                "label": "Growth",
+                "rank": 5
+              },
+              {
+                "id": "values",
+                "label": "Values",
+                "rank": 6
+              },
+              {
+                "id": "x-factor",
+                "label": "X-Factor",
+                "rank": 7
+              },
+              {
+                "id": "salary",
+                "label": "Salary",
+                "rank": 8
+              }
+            ],
+            "structuredData": {
+              "orderedMotivatorIds": [
+                "skills",
+                "location",
+                "teammates",
+                "supervisor",
+                "growth",
+                "values",
+                "x-factor",
+                "salary"
+              ],
+              "topPriorityReflection": "My test priorities."
+            }
+          },
+          "updatedAt": "2026-11-16T16:29:49.616Z"
+        }
+      ]
+    }
+  },
+  "assessmentId": "58b6bcff-46d0-4d31-9182-88cca2dc186e"
+}

@@ -6,12 +6,6 @@ import type { SuccessStoriesResponse, SuccessStoriesScreen, SuccessStory, Succes
 
 const MODULE_ID = "success-stories";
 
-const TEST_STORY_TITLE_UPDATES: Record<string, string> = {
-  "Story 2": "Built a Soccer Goal",
-  "Story 5": "Danced in the Nutcracker",
-  "Story 1": "Made National Honor Society",
-};
-
 interface LegacySuccessStory extends Partial<SuccessStory> {
   role?: string;
   actions?: string;
@@ -47,17 +41,7 @@ export function readSuccessStoriesResponse(): SuccessStoriesResponse {
   const moduleProgress = getModuleProgress(LMU_ORIGINAL_EXPERIENCE_ID, MODULE_ID);
   const response = moduleProgress?.responses as Partial<SuccessStoriesResponse> | undefined;
   const storedStories = Array.isArray(response?.stories) ? response.stories : [];
-  const titledStories = storedStories.map((story) => {
-    const title = TEST_STORY_TITLE_UPDATES[story.title];
-    return title ? { ...story, title } : story;
-  });
-  if (moduleProgress && titledStories.some((story, index) => story !== storedStories[index])) {
-    saveModuleProgress(LMU_ORIGINAL_EXPERIENCE_ID, {
-      ...moduleProgress,
-      responses: { ...response, stories: titledStories } as Record<string, unknown>,
-    });
-  }
-  const stories = titledStories.map((story) => normalizeStory(story as LegacySuccessStory));
+  const stories = storedStories.map((story) => normalizeStory(story as LegacySuccessStory));
   const storyIds = new Set(stories.map((story) => story.id));
   const selection = response?.topThreeSelection as Partial<TopThreeSelection> | undefined;
   const comparisons = Array.isArray(selection?.comparisons)
@@ -96,14 +80,20 @@ function saveResponse(response: SuccessStoriesResponse, requestedStatus?: Module
       ? "completed"
       : "available";
 
-  saveModuleProgress(LMU_ORIGINAL_EXPERIENCE_ID, {
+  return saveModuleProgress(LMU_ORIGINAL_EXPERIENCE_ID, {
     moduleId: MODULE_ID,
     status,
     startedAt: existing?.startedAt ?? new Date().toISOString(),
     completedAt: status === "completed" ? existing?.completedAt ?? new Date().toISOString() : undefined,
     responses: response as unknown as Record<string, unknown>,
-    derivedResults: existing?.derivedResults ?? {},
-    result: existing?.result,
+    derivedResults: { finalStoryIds: finalIds },
+    result: status === "completed" ? {
+      moduleId: MODULE_ID,
+      completedAt: existing?.completedAt ?? new Date().toISOString(),
+      highlights: finalIds.map((id) => validStories.find((story) => story.id === id)!.title),
+      rankedItems: finalIds.map((id, index) => ({id, label: validStories.find((story) => story.id === id)!.title, rank: index + 1})),
+      structuredData: { stories: validStories, finalStoryIds: finalIds },
+    } : undefined,
   });
 }
 
@@ -192,7 +182,7 @@ export function getFinalizedTopThreeStories() {
 }
 
 export function completeSuccessStories() {
-  saveResponse(readSuccessStoriesResponse(), "completed");
+  return saveResponse(readSuccessStoriesResponse(), "completed");
 }
 
 export function reconcileSuccessStoriesCompletion() {

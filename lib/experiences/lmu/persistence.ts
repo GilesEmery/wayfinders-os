@@ -15,6 +15,7 @@ const MODULE_TO_SECTION: Record<string, string> = {
 };
 
 export const SECTION_TO_MODULE = Object.fromEntries(Object.entries(MODULE_TO_SECTION).map(([moduleId, sectionKey]) => [sectionKey, moduleId]));
+let activeAssessmentId: string | undefined;
 const statuses = new Map<string, SaveStatus>();
 const listeners = new Set<() => void>();
 const unconfirmedSections = new Set<string>();
@@ -24,6 +25,11 @@ function publishStatus(key: string, status: SaveStatus) {
   for (const listener of listeners) listener();
 }
 const saves = createAcknowledgedSaveQueue({ delay: 1200, setTimer: (fn, delay) => setTimeout(fn, delay), clearTimer: (timer) => clearTimeout(timer as ReturnType<typeof setTimeout>), onStatus: publishStatus });
+export function setPersistenceAssessmentContext(assessmentId?: string) {
+  if (activeAssessmentId === assessmentId) { statuses.delete("restore"); return; }
+  for (const key of statuses.keys()) saves.cancel(key);
+  statuses.clear(); unconfirmedSections.clear(); activeAssessmentId = assessmentId;
+}
 export function subscribeToSaveStatus(listener: () => void) { listeners.add(listener); return () => { listeners.delete(listener); }; }
 export function saveStatusSnapshot() { return [...statuses.values()].includes("failed") ? "failed" : [...statuses.values()].includes("pending") ? "pending" : statuses.size ? "saved" : "idle"; }
 export function markRestoreFailure() { publishStatus("restore", "failed"); }
@@ -54,30 +60,32 @@ export async function loadServerAssessment() {
 
 export function scheduleSectionSave(progress: ParticipantModuleProgress, assessmentId?: string): Promise<boolean> {
   const sectionKey = sectionKeyFor(progress.moduleId);
+  const saveKey = `${assessmentId}:${sectionKey}`;
   if (!sectionKey || !assessmentId) return Promise.resolve(false);
   // Capture the current body before debounce; callers may keep editing their state.
   const body = JSON.stringify(progress.status === "completed" && progress.result
     ? { responseData: progress.responses, resultData: { result: progress.result, derivedResults: progress.derivedResults } }
     : { responseData: progress.responses, progress: { status: "in_progress", currentStep: progress.responses.resumeScreen, startedAt: progress.startedAt, completedAt: progress.completedAt } });
   const final = progress.status === "completed" && Boolean(progress.result);
-  if (unconfirmedSections.has(sectionKey)) { publishStatus(sectionKey, "failed"); return Promise.resolve(false); }
-  return saves.schedule(sectionKey, async () => {
-    if (unconfirmedSections.has(sectionKey)) return false;
+  if (unconfirmedSections.has(saveKey)) { publishStatus(saveKey, "failed"); return Promise.resolve(false); }
+  return saves.schedule(saveKey, async () => {
+    if (activeAssessmentId !== assessmentId || unconfirmedSections.has(saveKey)) return false;
     let result;
     try { result = await request(`/api/lmu/sections/${sectionKey}${final ? "/finalize" : ""}`, { method: final ? "POST" : "PUT", headers: { "x-lmu-assessment-id": assessmentId }, body }); }
-    catch (error) { if (error instanceof UnconfirmedRequestError) unconfirmedSections.add(sectionKey); throw error; }
+    catch (error) { if (error instanceof UnconfirmedRequestError) unconfirmedSections.add(saveKey); throw error; }
     return !final || sectionKey !== "motivator_rankings" || Boolean((result as { assessmentCompleted?: boolean }).assessmentCompleted);
   }, final);
 }
 
 export function deleteServerSection(moduleId: string, assessmentId?: string): Promise<boolean> {
   const sectionKey = sectionKeyFor(moduleId);
+  const saveKey = `${assessmentId}:${sectionKey}`;
   if (!sectionKey || !assessmentId) return Promise.resolve(false);
-  if (unconfirmedSections.has(sectionKey)) { publishStatus(sectionKey, "failed"); return Promise.resolve(false); }
-  return saves.schedule(sectionKey, async () => {
-    if (unconfirmedSections.has(sectionKey)) return false;
+  if (unconfirmedSections.has(saveKey)) { publishStatus(saveKey, "failed"); return Promise.resolve(false); }
+  return saves.schedule(saveKey, async () => {
+    if (activeAssessmentId !== assessmentId || unconfirmedSections.has(saveKey)) return false;
     try { await request(`/api/lmu/sections/${sectionKey}`, { method: "DELETE", headers: { "x-lmu-assessment-id": assessmentId } }); return true; }
-    catch (error) { if (error instanceof UnconfirmedRequestError) unconfirmedSections.add(sectionKey); throw error; }
+    catch (error) { if (error instanceof UnconfirmedRequestError) unconfirmedSections.add(saveKey); throw error; }
   }, true);
 }
 

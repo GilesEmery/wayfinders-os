@@ -1,4 +1,5 @@
 "use client";
+import {successStoryPreviousScreen} from "@/lib/experiences/lmu/module-progress";
 
 import { useOriginalProgress } from "./useOriginalProgress";
 import { LMUShell } from "./LMUShell";
@@ -168,9 +169,10 @@ export function SuccessStoriesModule({ media, startInEditor=false }: { media?: R
     setScreen(stories.length ? "collection" : "introduction");
   }
 
-  function finishSection() {
+  async function finishSection() {
     if (validStoryCount < SUCCESS_STORIES_MINIMUM || response.topThreeSelection?.finalStoryIds.length !== 3 || !response.topThreeSelection.finalizedAt) return;
-    completeSuccessStories();
+    const saved = await completeSuccessStories();
+    if (!saved) { window.alert("Your finished stories could not be saved. Keep this page open and retry."); return; }
     router.push("/experiences/life-mapping-u/original/modules");
   }
 
@@ -248,13 +250,12 @@ export function SuccessStoriesModule({ media, startInEditor=false }: { media?: R
     setScreen("top-three-intro");
   }
 
-  const storySteps: Screen[] = ["introduction", "collection", "editor", "top-three-intro", "comparison", "top-three-review"];
   function sectionBack() {
     if (screen === "introduction") return;
     if (screen === "editor") { if (draft) saveSuccessStoryDraft(draft); setScreen(stories.length ? "collection" : "introduction"); return; }
     if (screen === "collection") { setScreen("introduction"); return; }
     if (screen === "top-three-review") { setScreen("top-three-intro"); return; }
-    setScreen(storySteps[storySteps.indexOf(screen) - 1]);
+    setScreen(successStoryPreviousScreen(screen,stories.length>0));
   }
 
   const hasTopThreeWork = comparisons.length > 0 || Boolean(response.topThreeSelection?.proposedStoryIds.length) || Boolean(response.topThreeSelection?.finalStoryIds.length);
@@ -263,7 +264,7 @@ export function SuccessStoriesModule({ media, startInEditor=false }: { media?: R
     if (draft) saveSuccessStoryDraft(draft);
     saveSuccessStoriesLocation(screen);
   };
-  const startOverControl = <ModuleStartOverControl experienceId={LMU_ORIGINAL_EXPERIENCE_ID} moduleHref="/experiences/life-mapping-u/module/success-stories" moduleId="success-stories" screen={screen} onBack={screen === "introduction" ? undefined : sectionBack} onBackToSections={preserveSuccessStoriesLocation} redo={topThreeRedo} />;
+  const startOverControl = <ModuleStartOverControl experienceId={LMU_ORIGINAL_EXPERIENCE_ID} moduleHref="/experiences/life-mapping-u/module/success-stories" moduleId="success-stories" screen={screen} currentStep={screen === "introduction" ? 1 : ["editor", "collection"].includes(screen) ? 2 : screen === "top-three-intro" ? 3 : screen === "comparison" ? 4 : 5} totalSteps={5} onBack={screen === "introduction" ? undefined : sectionBack} onBackToSections={preserveSuccessStoriesLocation} redo={topThreeRedo} />;
 
   return (
     <LMUShell context="Success Stories" theme="dark" journeyHref="/experiences/life-mapping-u/original/modules" onJourneyReturn={preserveSuccessStoriesLocation} onInternalBack={screen === "introduction" ? undefined : sectionBack}>
@@ -310,7 +311,7 @@ export function SuccessStoriesModule({ media, startInEditor=false }: { media?: R
               </ul>
             </aside>
             <StoryField label="Age / Life Stage" prompt="Optional"><select value={draft.ageRange} onChange={(event) => updateDraft("ageRange", event.target.value)}><option value="">Choose an age range</option>{successStoryAgeRanges.map((range) => <option key={range} value={range}>{range === "Not sure / Prefer not to specify" ? range : `Ages ${range}`}</option>)}</select></StoryField>
-            <StoryField label="Title" prompt="Give this story a short name that reminds you what it's about." error={errors.title}><input value={draft.title} onChange={(event) => updateDraft("title", event.target.value)} placeholder="Organized our neighborhood fundraiser" /></StoryField>
+            <StoryField label="Title" prompt="Give this story a short name that reminds you what it's about." error={errors.title}><input maxLength={300} value={draft.title} onChange={(event) => updateDraft("title", event.target.value)} placeholder="Organized our neighborhood fundraiser" /></StoryField>
             <StoryField label="What happened?" prompt="Tell the story. For example, what role did you play? What did you accomplish or contribute? Think about your actions, decisions, things you created, problems you solved, people you helped, or responsibilities you carried." error={errors.story}><textarea rows={8} value={draft.story} onChange={(event) => updateDraft("story", event.target.value)} /></StoryField>
             <StoryField label="What did you like? What were you good at?" optional prompt="What did you like about this experience? What did you do well? Where did you notice abilities, skills, or strengths in yourself?"><textarea rows={7} value={draft.reflection} onChange={(event) => updateDraft("reflection", event.target.value)} /></StoryField>
             <div className="story-form-actions"><button className="story-cancel" type="button" onClick={cancelEditing}>Cancel</button><button className="button button-primary" type="submit"><span>Save Story</span><span aria-hidden="true">→</span></button></div>

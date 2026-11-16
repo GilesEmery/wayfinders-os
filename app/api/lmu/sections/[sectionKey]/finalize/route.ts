@@ -1,3 +1,5 @@
+import {rebuildLMUResult, LMUAnswerError} from "@/lib/experiences/lmu/result-rebuild";
+import type {ParticipantModuleProgress} from "@/lib/experiences/lmu/types";
 import { revalidatePath } from "next/cache";
 import { motivatorDefinitions } from "@/modules/lmu/current-motivator-rankings/curriculum";
 import { LMU_SECTION_KEYS } from "@/lib/experiences/lmu/server/constants";
@@ -27,8 +29,11 @@ export async function POST(request: NextRequest, context: Context) {
 
     const now = new Date().toISOString();
     const { admin, participant, assessment } = resolved;
+    // Preserve the response paired with an existing immutable result on retry.
+    const finalized = await admin.from("lmu_results").select("assessment_id").eq("assessment_id", assessment.id).eq("section_key", sectionKey).maybeSingle();
+    if (finalized.error) return apiError("Unable to verify completed section state.", 500);
     let finalResultData = resultData;
-    if (sectionKey === "motivator_rankings") {
+    if (!finalized.data && sectionKey === "motivator_rankings") {
       const order = (responseData as Record<string, unknown> | undefined)?.orderedMotivatorIds;
       if (!Array.isArray(order) || order.length !== motivatorIds.length || new Set(order).size !== motivatorIds.length || !motivatorIds.every((id) => order.includes(id))) return apiError("Confirm all eight motivators before saving your response.", 400);
       const sources = await admin.from("lmu_section_progress").select("section_key").eq("assessment_id", assessment.id).eq("status", "completed");
@@ -41,9 +46,24 @@ export async function POST(request: NextRequest, context: Context) {
       finalResultData = { result: { moduleId: "current-motivator-rankings", completedAt: now, highlights: rankedItems.map((item) => item.label), rankedItems, structuredData: { orderedMotivatorIds: order, topPriorityReflection: reflection ?? "" } }, derivedResults: { orderedMotivatorIds: order, topPriorityReflection: reflection ?? "" } };
 
     }
-    // Preserve the response paired with an existing immutable result on retry.
-    const finalized = await admin.from("lmu_results").select("assessment_id").eq("assessment_id", assessment.id).eq("section_key", sectionKey).maybeSingle();
-    if (finalized.error) return apiError("Unable to verify completed section state.", 500);
+    if (!finalized.data && sectionKey !== "motivator_rankings") {
+      let topStoryIds: string[] | undefined;
+      let sourceProgress: ParticipantModuleProgress[] = [];
+      if (sectionKey === "transferable_skills" || sectionKey === "salary") {
+        const [responses, results, progress] = await Promise.all([
+          admin.from("lmu_responses").select("section_key,response_data").eq("assessment_id",assessment.id),
+          admin.from("lmu_results").select("section_key,result_data").eq("assessment_id",assessment.id),
+          admin.from("lmu_section_progress").select("section_key,status,completed_at").eq("assessment_id",assessment.id),
+        ]);
+        if(responses.error || results.error || progress.error) return apiError("Unable to verify source answers.",500);
+        const stories = responses.data?.find(row=>row.section_key === "success_stories")?.response_data as unknown as {topThreeSelection?:{finalStoryIds?:string[]}} | undefined;
+        topStoryIds = stories?.topThreeSelection?.finalStoryIds;
+        if(sectionKey === "transferable_skills" && !progress.data?.some(row=>row.section_key === "success_stories" && row.status === "completed")) return apiError("Finalize your Success Stories first.",400);
+        const ids: Record<string,string>={success_stories:"success-stories",transferable_skills:"transferable-skills",x_factor:"x-factor",motivator_rankings:"current-motivator-rankings"};
+        sourceProgress=(progress.data??[]).map(row=>({derivedResults:{},moduleId:ids[row.section_key]??row.section_key,status:row.status==="completed"?"completed":"in-progress",completedAt:row.completed_at??undefined,responses:(responses.data?.find(value=>value.section_key===row.section_key)?.response_data??{}) as Record<string,unknown>,result:(results.data?.find(value=>value.section_key===row.section_key)?.result_data as unknown as {result?:ParticipantModuleProgress["result"]})?.result}));
+      }
+      finalResultData = rebuildLMUResult(sectionKey,responseData,now,{topStoryIds,progress:sourceProgress});
+    }
     // Persist the draft before creating an immutable completed result.
     const responseWrite = responseData && !finalized.data ? await admin.from("lmu_responses").upsert({ assessment_id: assessment.id, section_key: sectionKey, response_data: responseData as Json }, { onConflict: "assessment_id,section_key" }) : { error: null };
     if (responseWrite.error) return apiError("Unable to save your responses. Please retry.", 500);
@@ -61,6 +81,7 @@ export async function POST(request: NextRequest, context: Context) {
     if (assessmentCompleted) { revalidatePath("/dashboard"); revalidatePath("/my-journey"); revalidatePath("/account"); }
     return NextResponse.json({ ok: true, sectionKey, finalizedAt: now, assessmentCompleted });
   } catch (error) {
+    if (error instanceof LMUAnswerError) return apiError(error.message,400);
     if (error instanceof PayloadError) return apiError(error.message, error.status);
     return apiError("Unable to finalize this section.", 500);
   }
